@@ -1,3 +1,10 @@
 ネット経由での勉強会を予定しています。
 
-* [線形代数下読み](https://join.skype.com/vYka2ga)
+* [線形代数下読み](https://join.skype.com/vYka2ga) （Skype）
+
+対面での勉強会から派生しました。
+
+* [池袋物理学勉強会](http://ikeph.connpass.com/)
+* [池袋数学勉強会](http://ikemath.connpass.com/)
+
+お問い合わせは[@7shi](https://twitter.com/7shi)までお願いします。
