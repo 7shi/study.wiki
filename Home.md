@@ -1,7 +1,7 @@
 ネット経由での勉強会を予定しています。
 
 * [線形代数下読み](https://join.skype.com/vYka2ga) （Skype）
-    * 2015.09.07（月） 20:00 https://whiteboardfox.com/42833-1904-1774 ([png](https://github.com/7shi/study/blob/master/linear/20150907.png))
+    * 2015.09.07（月） 22:00 https://whiteboardfox.com/42833-1904-1774 ([png](https://github.com/7shi/study/blob/master/linear/20150907.png))
 
 対面での勉強会から派生しました。
 
