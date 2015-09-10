@@ -13,6 +13,6 @@
 
 お問い合わせは[@7shi](https://twitter.com/7shi)までお願いします。
 
-# 謝辞
+### 謝辞
 
 [Skype数学勉強会](http://www52.atwiki.jp/sms20120113/)さんの手法を参考にさせていただきました。
