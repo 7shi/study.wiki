@@ -6,7 +6,7 @@
 * [線形代数下読み](https://join.skype.com/vYka2ga) （Skype）
     * 2015.09.07（月） 22:00 https://whiteboardfox.com/42833-1904-1774 ([png](https://github.com/7shi/study/blob/master/linear/20150907.png))
 * [初心者による解析力学勉強会](https://join.skype.com/yJg2q0k) （Skype）
-    * 2015.09.24（木） 20:00 https://whiteboardfox.com/43242-5018-5133
+    * [2015.09.24（木） 20:00](http://ikeph.connpass.com/event/20163/) https://whiteboardfox.com/43242-5018-5133
 
 対面での勉強会から派生しました。
 
