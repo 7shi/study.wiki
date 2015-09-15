@@ -1,7 +1,7 @@
 ネット経由での勉強会を予定しています。
 
 * [量子力学下読み](https://join.skype.com/AQLp7p3) （Skype）
-    * [2015.09.15（火） 21:00](http://ikeph.connpass.com/event/20062/) https://whiteboardfox.com/43001-6797-4482
+    * [2015.09.15（火） 21:00](http://ikeph.connpass.com/event/20062/) https://whiteboardfox.com/43001-6797-4482 ([png](https://github.com/7shi/study/blob/master/quantum/20150915.png))
     * 2015.09.09（水） 21:00 https://whiteboardfox.com/42963-1842-9474 ([png](https://github.com/7shi/study/blob/master/quantum/20150909.png))
 * [線形代数下読み](https://join.skype.com/vYka2ga) （Skype）
     * [2015.09.22（火） 20:00](http://ikemath.connpass.com/event/20165/) https://whiteboardfox.com/43243-5305-3468
