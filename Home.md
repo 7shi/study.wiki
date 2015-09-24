@@ -1,4 +1,4 @@
-ネット経由での勉強会を予定しています。
+オンラインでの勉強会を開催しています。
 
 * [量子力学下読み](https://join.skype.com/AQLp7p3) （Skype）
     * [2015.10.01（木） 21:00](http://ikeph.connpass.com/event/20276/) https://whiteboardfox.com/43401-9127-8079
