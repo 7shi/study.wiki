@@ -10,6 +10,9 @@
 * [初心者による解析力学勉強会](https://join.skype.com/yJg2q0k) （Skype）
     * [2015.10.08（木） 20:00](http://ikeph.connpass.com/event/20592/) https://whiteboardfox.com/43881-6407-1341
     * [2015.09.24（木） 20:00](http://ikeph.connpass.com/event/20163/) https://whiteboardfox.com/43242-5018-5133 ([PNG](https://github.com/7shi/study/blob/master/amech/20150924.png))
+* [初級ラテン語勉強会](https://join.skype.com/A37yyy2) （Skype）
+    * [2015.10.05（月） 21:00](http://connpass.com/event/20845/) https://whiteboardfox.com/44235-2447-9766
+    * [2015.09.26（土） 22:00](http://connpass.com/event/20487/) https://whiteboardfox.com/43630-2983-0657 ([PNG](https://github.com/7shi/study/blob/master/latin/20150927.png))
 
 対面での勉強会から派生しました。
 
