@@ -7,7 +7,7 @@
 
 量子力学下読み ([Skypeグループ](https://join.skype.com/AQLp7p3))
 
-* [2015.10.01(木) 21:00](http://ikeph.connpass.com/event/20276/) https://whiteboardfox.com/43401-9127-8079
+* [2015.10.01(木) 21:00](http://ikeph.connpass.com/event/20276/) https://whiteboardfox.com/44283-4468-4971
 * [2015.09.15(火) 21:00](http://ikeph.connpass.com/event/20062/) https://whiteboardfox.com/43001-6797-4482 ([PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png))
 * 2015.09.09(水) 21:00 https://whiteboardfox.com/42963-1842-9474 ([PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png))
 
