@@ -33,12 +33,13 @@
 
 初級ラテン語勉強会 ([Skypeグループ](https://join.skype.com/A37yyy2))
 
+* [2015.10.19(月) 21:30](http://connpass.com/event/20845/), [ホワイトボード](https://whiteboardfox.com/44548-1102-6906)
 * [2015.10.05(月) 21:00](http://connpass.com/event/20845/), [ホワイトボード](https://whiteboardfox.com/44235-2447-9766) ([PNG](https://github.com/7shi/study/blob/master/latin/20151005.png))
 * [2015.09.26(土) 22:00](http://connpass.com/event/20487/), [ホワイトボード](https://whiteboardfox.com/43630-2983-0657) ([PNG](https://github.com/7shi/study/blob/master/latin/20150927.png))
 
 新・初級ラテン語リーディング ([Skypeグループ](https://join.skype.com/A37yyy2))
 
-* [2015.10.12(月) 21:00](http://connpass.com/event/20846/), [ホワイトボード](https://whiteboardfox.com/44247-0121-4813)
+* [2015.10.12(月) 21:30](http://connpass.com/event/20846/), [ホワイトボード](https://whiteboardfox.com/44247-0121-4813)
 
 ## 謝辞
 
