@@ -8,37 +8,37 @@
 
 オンラインで学ぶ微分方程式入門 ([Skypeグループ](https://join.skype.com/wOUrCx6gY9oG))
 
-* [2015.10.15(木) 21:00](http://ikemath.connpass.com/event/21005/) https://whiteboardfox.com/44534-0206-0792
+* [2015.10.15(木) 21:00](http://ikemath.connpass.com/event/21005/), [ホワイトボード](https://whiteboardfox.com/44534-0206-0792)
 
 【休止中】線形代数下読み ([Skypeグループ](https://join.skype.com/vYka2ga))
 
-* [2015.09.22(火) 20:00](http://ikemath.connpass.com/event/20165/) https://whiteboardfox.com/43243-5305-3468 ([PNG](https://github.com/7shi/study/blob/master/linear/20150922.png))
-* 2015.09.07(月) 22:00 https://whiteboardfox.com/42833-1904-1774 ([PNG](https://github.com/7shi/study/blob/master/linear/20150907.png))
+* [2015.09.22(火) 20:00](http://ikemath.connpass.com/event/20165/), [ホワイトボード](https://whiteboardfox.com/43243-5305-3468) ([PNG](https://github.com/7shi/study/blob/master/linear/20150922.png))
+* 2015.09.07(月) 22:00, [ホワイトボード](https://whiteboardfox.com/42833-1904-1774) ([PNG](https://github.com/7shi/study/blob/master/linear/20150907.png))
 
 ## [江戸川物理学勉強会](http://ikeph.connpass.com/)
 
 量子力学下読み ([Skypeグループ](https://join.skype.com/AQLp7p3))
 
-* [2015.10.13(火) 21:00](http://ikeph.connpass.com/event/20893/) https://whiteboardfox.com/43401-9127-8079
-* [2015.10.01(木) 21:00](http://ikeph.connpass.com/event/20276/) https://whiteboardfox.com/44283-4468-4971 ([PNG](https://github.com/7shi/study/blob/master/quantum/20151001.png))
-* [2015.09.15(火) 21:00](http://ikeph.connpass.com/event/20062/) https://whiteboardfox.com/43001-6797-4482 ([PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png))
-* 2015.09.09(水) 21:00 https://whiteboardfox.com/42963-1842-9474 ([PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png))
+* [2015.10.13(火) 21:00](http://ikeph.connpass.com/event/20893/), [ホワイトボード](https://whiteboardfox.com/43401-9127-8079)
+* [2015.10.01(木) 21:00](http://ikeph.connpass.com/event/20276/), [ホワイトボード](https://whiteboardfox.com/44283-4468-4971) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151001.png))
+* [2015.09.15(火) 21:00](http://ikeph.connpass.com/event/20062/), [ホワイトボード](https://whiteboardfox.com/43001-6797-4482) ([PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png))
+* 2015.09.09(水) 21:00, [ホワイトボード](https://whiteboardfox.com/42963-1842-9474) ([PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png))
 
 初心者による解析力学勉強会 ([Skypeグループ](https://join.skype.com/yJg2q0k))
 
-* [2015.10.08(木) 20:00](http://ikeph.connpass.com/event/20592/) https://whiteboardfox.com/43881-6407-1341
-* [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/) https://whiteboardfox.com/43242-5018-5133 ([PNG](https://github.com/7shi/study/blob/master/amech/20150924.png))
+* [2015.10.08(木) 20:00](http://ikeph.connpass.com/event/20592/), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341)
+* [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133) ([PNG](https://github.com/7shi/study/blob/master/amech/20150924.png))
 
 ## [初級ラテン語勉強会](http://connpass.com/series/372/)
 
 初級ラテン語勉強会 ([Skypeグループ](https://join.skype.com/A37yyy2))
 
-* [2015.10.05(月) 21:00](http://connpass.com/event/20845/) https://whiteboardfox.com/44235-2447-9766
-* [2015.09.26(土) 22:00](http://connpass.com/event/20487/) https://whiteboardfox.com/43630-2983-0657 ([PNG](https://github.com/7shi/study/blob/master/latin/20150927.png))
+* [2015.10.05(月) 21:00](http://connpass.com/event/20845/), [ホワイトボード](https://whiteboardfox.com/44235-2447-9766) ([PNG](https://github.com/7shi/study/blob/master/latin/20151005.png))
+* [2015.09.26(土) 22:00](http://connpass.com/event/20487/), [ホワイトボード](https://whiteboardfox.com/43630-2983-0657) ([PNG](https://github.com/7shi/study/blob/master/latin/20150927.png))
 
 新・初級ラテン語リーディング ([Skypeグループ](https://join.skype.com/A37yyy2))
 
-* [2015.10.12(月) 21:00](http://connpass.com/event/20846/) https://whiteboardfox.com/44247-0121-4813
+* [2015.10.12(月) 21:00](http://connpass.com/event/20846/), [ホワイトボード](https://whiteboardfox.com/44247-0121-4813)
 
 ## 謝辞
 
