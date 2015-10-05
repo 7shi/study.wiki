@@ -1,9 +1,21 @@
-オンラインでの勉強会を開催しています。
+オンラインで勉強会を開催しています。
 
-線形代数下読み ([Skypeグループ](https://join.skype.com/vYka2ga))
+※ 対面での勉強会から派生しました。
+
+お問い合わせは[@7shi](https://twitter.com/7shi)までお願いします。
+
+## [IKE 数学勉強会](http://ikemath.connpass.com/)
+
+オンラインで学ぶ微分方程式入門 ([Skypeグループ](https://join.skype.com/wOUrCx6gY9oG))
+
+* [2015.10.15(木) 21:00](http://ikemath.connpass.com/event/21005/) https://whiteboardfox.com/44534-0206-0792
+
+【休止中】線形代数下読み ([Skypeグループ](https://join.skype.com/vYka2ga))
 
 * [2015.09.22(火) 20:00](http://ikemath.connpass.com/event/20165/) https://whiteboardfox.com/43243-5305-3468 ([PNG](https://github.com/7shi/study/blob/master/linear/20150922.png))
 * 2015.09.07(月) 22:00 https://whiteboardfox.com/42833-1904-1774 ([PNG](https://github.com/7shi/study/blob/master/linear/20150907.png))
+
+## [江戸川物理学勉強会](http://ikeph.connpass.com/)
 
 量子力学下読み ([Skypeグループ](https://join.skype.com/AQLp7p3))
 
@@ -17,6 +29,8 @@
 * [2015.10.08(木) 20:00](http://ikeph.connpass.com/event/20592/) https://whiteboardfox.com/43881-6407-1341
 * [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/) https://whiteboardfox.com/43242-5018-5133 ([PNG](https://github.com/7shi/study/blob/master/amech/20150924.png))
 
+## [初級ラテン語勉強会](http://connpass.com/series/372/)
+
 初級ラテン語勉強会 ([Skypeグループ](https://join.skype.com/A37yyy2))
 
 * [2015.10.05(月) 21:00](http://connpass.com/event/20845/) https://whiteboardfox.com/44235-2447-9766
@@ -26,14 +40,6 @@
 
 * [2015.10.12(月) 21:00](http://connpass.com/event/20846/) https://whiteboardfox.com/44247-0121-4813
 
-対面での勉強会から派生しました。
-
-* [池袋物理学勉強会](http://ikeph.connpass.com/)
-* [池袋数学勉強会](http://ikemath.connpass.com/)
-* [初級ラテン語勉強会](http://connpass.com/series/372/)
-
-お問い合わせは[@7shi](https://twitter.com/7shi)までお願いします。
-
-### 謝辞
+## 謝辞
 
 [Skype数学勉強会](http://www52.atwiki.jp/sms20120113/)さんの手法を参考にさせていただきました。
