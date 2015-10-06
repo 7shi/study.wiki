@@ -29,6 +29,10 @@
 * [2015.10.08(木) 20:00](http://ikeph.connpass.com/event/20592/), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341)
 * [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133) ([PNG](https://github.com/7shi/study/blob/master/amech/20150924.png))
 
+番外編
+
+* 2015.10.06(火) 20:00 [ホワイトボード](https://whiteboardfox.com/44597-9807-2465) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151006.png))
+
 ## [初級ラテン語勉強会](http://connpass.com/series/372/)
 
 初級ラテン語勉強会 ([Skype](https://join.skype.com/A37yyy2), [ハングアウト](https://hangouts.google.com/call/emeu3vpe5t4kabi3i4ylm56jhma))
