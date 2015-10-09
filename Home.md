@@ -31,7 +31,7 @@
 
 番外編
 
-* 2015.10.08(木) 20:00 [ホワイトボード](https://whiteboardfox.com/44757-3045-8894)
+* 2015.10.08(木) 20:00 [ホワイトボード](https://whiteboardfox.com/44757-3045-8894) ([PNG1](https://github.com/7shi/study/blob/master/quantum/20151008-1.png), [PNG2](https://github.com/7shi/study/blob/master/quantum/20151008-2.png))
 * 2015.10.06(火) 20:00 [ホワイトボード](https://whiteboardfox.com/44597-9807-2465) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151006.png))
 
 ## [初級ラテン語勉強会](http://connpass.com/series/372/)
