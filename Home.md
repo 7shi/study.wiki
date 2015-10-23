@@ -28,7 +28,8 @@
 
 初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k), [ハングアウト](https://hangouts.google.com/call/lbovqosh7hrb43wuevgyyd53yqa))
 
-* [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341)
+* [2015.11.13(金) 19:30](http://ikeph.connpass.com/event/21189/), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341)
+* [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/amech/20151022.png)
 * [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133) ([PNG](https://github.com/7shi/study/blob/master/amech/20150924.png))
 
 番外編（場の古典論）
