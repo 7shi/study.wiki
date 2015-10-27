@@ -20,7 +20,8 @@
 
 量子力学下読み ([Skype](https://join.skype.com/AQLp7p3), [ハングアウト](https://hangouts.google.com/call/5myk3mipjzertv3hdgret7r424a))
 
-* [2015.10.27(火) 21:00](http://ikeph.connpass.com/event/21559/), [ホワイトボード](https://whiteboardfox.com/45259-3873-5590)
+* 2015.11.10(火) 21:00
+* [2015.10.27(火) 21:00](http://ikeph.connpass.com/event/21559/), [ホワイトボード](https://whiteboardfox.com/45259-3873-5590) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151027.png))
 * [2015.10.13(火) 21:00](http://ikeph.connpass.com/event/20893/), [ホワイトボード](https://whiteboardfox.com/43401-9127-8079)
 * [2015.10.01(木) 21:00](http://ikeph.connpass.com/event/20276/), [ホワイトボード](https://whiteboardfox.com/44283-4468-4971) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151001.png))
 * [2015.09.15(火) 21:00](http://ikeph.connpass.com/event/20062/), [ホワイトボード](https://whiteboardfox.com/43001-6797-4482) ([PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png))
