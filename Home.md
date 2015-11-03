@@ -36,6 +36,7 @@
 
 番外編（場の古典論）
 
+* 2015.11.03(火) 21:00 [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/fields/20151103.png)
 * 2015.10.20(火) 21:00 [ホワイトボード](https://whiteboardfox.com/45570-4493-7877) ([PNG](https://github.com/7shi/study/blob/master/fields/20151020.png))
 
 番外編（量子情報）
