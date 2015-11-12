@@ -8,7 +8,7 @@
 
 オンラインで学ぶ微分方程式入門 ([Skype](https://join.skype.com/wOUrCx6gY9oG), [ハングアウト](https://hangouts.google.com/call/jes6bwljqdeyb2mihtyi563co4a))
 
-* [2015.11.12(木) 21:00](http://ikemath.connpass.com/event/22211/)
+* [2015.11.12(木) 21:00](http://ikemath.connpass.com/event/22211/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151112.png)
 * [2015.10.29(木) 21:00](http://ikemath.connpass.com/event/21532/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151029.png)
 * [2015.10.15(木) 21:00](http://ikemath.connpass.com/event/21005/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151015.png)
 
@@ -21,6 +21,7 @@
 
 量子力学下読み ([Skype](https://join.skype.com/AQLp7p3), [ハングアウト](https://hangouts.google.com/call/5myk3mipjzertv3hdgret7r424a))
 
+* [2015.11.24(火) 21:00](http://ikeph.connpass.com/event/22730/)
 * [2015.11.10(火) 21:00](http://ikeph.connpass.com/event/22107/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/quantum/20151110.png)
 * [2015.10.27(火) 21:00](http://ikeph.connpass.com/event/21559/), [ホワイトボード](https://whiteboardfox.com/45259-3873-5590) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151027.png))
 * [2015.10.13(火) 21:00](http://ikeph.connpass.com/event/20893/), [ホワイトボード](https://whiteboardfox.com/43401-9127-8079) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151013.png))
