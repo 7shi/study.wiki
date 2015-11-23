@@ -30,12 +30,6 @@
 * [2015.09.15(火) 21:00](http://ikeph.connpass.com/event/20062/), [ホワイトボード](https://whiteboardfox.com/43001-6797-4482) ([PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png))
 * 2015.09.09(水) 21:00, [ホワイトボード](https://whiteboardfox.com/42963-1842-9474) ([PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png))
 
-初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k), [ハングアウト](https://hangouts.google.com/call/lbovqosh7hrb43wuevgyyd53yqa))
-
-* [2015.11.13(金) 19:30](http://ikeph.connpass.com/event/21934/), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341) ([PNG](https://github.com/7shi/study/blob/master/amech/20151113.png))
-* [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/amech/20151022.png)
-* [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133) ([PNG](https://github.com/7shi/study/blob/master/amech/20150924.png))
-
 番外編（場の古典論）
 
 * 2015.11.23(月) 20:00 [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/fields/20151123.png)
@@ -47,6 +41,12 @@
 
 * 2015.10.08(木) 20:00 [ホワイトボード](https://whiteboardfox.com/44757-3045-8894) ([PNG](https://github.com/7shi/study/blob/master/qinfo/20151008.png))
 * 2015.10.06(火) 20:00 [ホワイトボード](https://whiteboardfox.com/44597-9807-2465) ([PNG](https://github.com/7shi/study/blob/master/qinfo/20151006.png))
+
+【完了】初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k), [ハングアウト](https://hangouts.google.com/call/lbovqosh7hrb43wuevgyyd53yqa))
+
+* [2015.11.13(金) 19:30](http://ikeph.connpass.com/event/21934/), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341) ([PNG](https://github.com/7shi/study/blob/master/amech/20151113.png))
+* [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/amech/20151022.png)
+* [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133) ([PNG](https://github.com/7shi/study/blob/master/amech/20150924.png))
 
 ## [初級ラテン語勉強会](http://connpass.com/series/372/)
 
