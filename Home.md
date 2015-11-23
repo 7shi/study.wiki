@@ -48,6 +48,10 @@
 * [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/amech/20151022.png)
 * [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133) ([PNG](https://github.com/7shi/study/blob/master/amech/20150924.png))
 
+## [マルコフ連鎖モンテカルロ法とその周辺 読書会](http://readmcmc.connpass.com/)
+
+* [2015.12.01(火) 23:00](http://readmcmc.connpass.com/event/23328/)
+
 ## [初級ラテン語勉強会](http://connpass.com/series/372/)
 
 初級ラテン語勉強会 ([Skype](https://join.skype.com/A37yyy2), [ハングアウト](https://hangouts.google.com/call/emeu3vpe5t4kabi3i4ylm56jhma))
