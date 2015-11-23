@@ -60,6 +60,7 @@
 
 新・初級ラテン語リーディング ([Skype](https://join.skype.com/A37yyy2), [ハングアウト](https://hangouts.google.com/call/emeu3vpe5t4kabi3i4ylm56jhma))
 
+* [2015.12.07(月) 21:30](http://connpass.com/event/23320/)
 * [2015.11.09(月) 21:30](http://connpass.com/event/22043/)
 * [2015.10.26(月) 21:30](http://connpass.com/event/21352/)
 * [2015.10.12(月) 21:30](http://connpass.com/event/20846/), [ホワイトボード](https://whiteboardfox.com/44247-0121-4813)
