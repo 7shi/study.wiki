@@ -8,6 +8,7 @@
 
 オンラインで学ぶ微分方程式入門 ([Skype](https://join.skype.com/wOUrCx6gY9oG), [ハングアウト](https://hangouts.google.com/call/jes6bwljqdeyb2mihtyi563co4a))
 
+* [2015.11.26(木) 21:00](http://ikemath.connpass.com/event/22838/)
 * [2015.11.12(木) 21:00](http://ikemath.connpass.com/event/22211/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151112.png)
 * [2015.10.29(木) 21:00](http://ikemath.connpass.com/event/21532/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151029.png)
 * [2015.10.15(木) 21:00](http://ikemath.connpass.com/event/21005/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151015.png)
