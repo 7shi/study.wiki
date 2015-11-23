@@ -4,6 +4,11 @@
 
 お問い合わせは[@7shi](https://twitter.com/7shi)までお願いします。
 
+ホワイトボードのサービスは以下の2つを状況に応じて使い分けます。
+
+* https://whiteboardfox.com/ 参加登録不要、10人まで
+* https://idroo.com/ 書込みに参加登録が必要、閲覧のみは不要
+
 ## [IKE 数学勉強会](http://ikemath.connpass.com/)
 
 オンラインで学ぶ微分方程式入門 ([Skype](https://join.skype.com/wOUrCx6gY9oG), [ハングアウト](https://hangouts.google.com/call/jes6bwljqdeyb2mihtyi563co4a))
