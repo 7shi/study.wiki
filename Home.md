@@ -7,7 +7,7 @@
 ホワイトボードのサービスは以下の2つを状況に応じて使い分けます。
 
 * https://whiteboardfox.com/ 参加登録不要、10人まで
-* https://idroo.com/ 書込みに参加登録が必要、閲覧だけなら不要
+* https://idroo.com/ 書き込みに参加登録が必要、閲覧だけなら不要
 
 ## [IKE 数学勉強会](http://ikemath.connpass.com/)
 
