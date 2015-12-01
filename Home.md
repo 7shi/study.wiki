@@ -59,7 +59,8 @@
 
 マルコフ連鎖モンテカルロ法とその周辺 読書会 ([Skype](https://join.skype.com/yPXtM0JTwUUb), [ハングアウト](https://hangouts.google.com/call/4gt2nda6xj5jj7w26v6q4ragnma))
 
-* [2015.12.01(火) 23:00](http://readmcmc.connpass.com/event/23328/)
+* [2015.12.08(火) 23:00](http://readmcmc.connpass.com/event/23719/)
+* [2015.12.01(火) 23:00](http://readmcmc.connpass.com/event/23328/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/mcmc/20151201.png)
 
 ## [初級ラテン語勉強会](http://connpass.com/series/372/)
 
