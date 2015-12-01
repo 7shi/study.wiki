@@ -13,7 +13,8 @@
 
 オンラインで学ぶ微分方程式入門 ([Skype](https://join.skype.com/wOUrCx6gY9oG), [ハングアウト](https://hangouts.google.com/call/jes6bwljqdeyb2mihtyi563co4a))
 
-* [2015.11.26(木) 21:00](http://ikemath.connpass.com/event/22838/)
+* [2015.12.10(木) 21:00](http://ikemath.connpass.com/event/23509/)
+* [2015.11.26(木) 21:00](http://ikemath.connpass.com/event/22838/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151126.png)
 * [2015.11.12(木) 21:00](http://ikemath.connpass.com/event/22211/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151112.png)
 * [2015.10.29(木) 21:00](http://ikemath.connpass.com/event/21532/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151029.png)
 * [2015.10.15(木) 21:00](http://ikemath.connpass.com/event/21005/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151015.png)
@@ -37,6 +38,7 @@
 
 番外編（場の古典論）
 
+* 2015.11.29(日) 13:30 [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/fields/20151129.png)
 * 2015.11.23(月) 20:00 [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/fields/20151123.png)
 * 2015.11.20(金) 21:00 [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/fields/20151120.png)
 * 2015.11.03(火) 21:00 [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/fields/20151103.png)
