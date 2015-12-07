@@ -69,7 +69,7 @@
 * [2015.12.07(月) 21:30](http://connpass.com/event/23320/)
 * [2015.11.09(月) 21:30](http://connpass.com/event/22043/)
 * [2015.10.26(月) 21:30](http://connpass.com/event/21352/)
-* [2015.10.12(月) 21:30](http://connpass.com/event/20846/), [ホワイトボード](https://whiteboardfox.com/44247-0121-4813)
+* [2015.10.12(月) 21:30](http://connpass.com/event/20846/), [ホワイトボード](https://whiteboardfox.com/44247-0121-4813)([PNG](https://github.com/7shi/study/blob/master/latin/20151012.png))
 
 ## [IKE 数学勉強会](http://ikemath.connpass.com/)
 
