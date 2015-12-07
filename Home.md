@@ -9,21 +9,6 @@
 * https://whiteboardfox.com/ 参加登録不要、10人まで
 * https://idroo.com/ 書き込みに参加登録が必要、閲覧だけなら不要
 
-## [IKE 数学勉強会](http://ikemath.connpass.com/)
-
-オンラインで学ぶ微分方程式入門 ([Skype](https://join.skype.com/wOUrCx6gY9oG), [ハングアウト](https://hangouts.google.com/call/jes6bwljqdeyb2mihtyi563co4a))
-
-* [2015.12.10(木) 21:00](http://ikemath.connpass.com/event/23509/)
-* [2015.11.26(木) 21:00](http://ikemath.connpass.com/event/22838/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151126.png)
-* [2015.11.12(木) 21:00](http://ikemath.connpass.com/event/22211/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151112.png)
-* [2015.10.29(木) 21:00](http://ikemath.connpass.com/event/21532/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151029.png)
-* [2015.10.15(木) 21:00](http://ikemath.connpass.com/event/21005/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151015.png)
-
-【休止中】線形代数下読み ([Skype](https://join.skype.com/vYka2ga))
-
-* [2015.09.22(火) 20:00](http://ikemath.connpass.com/event/20165/), [ホワイトボード](https://whiteboardfox.com/43243-5305-3468) ([PNG](https://github.com/7shi/study/blob/master/linear/20150922.png))
-* 2015.09.07(月) 22:00, [ホワイトボード](https://whiteboardfox.com/42833-1904-1774) ([PNG](https://github.com/7shi/study/blob/master/linear/20150907.png))
-
 ## [江戸川物理学勉強会](http://ikeph.connpass.com/)
 
 量子力学下読み ([Skype](https://join.skype.com/AQLp7p3), [ハングアウト](https://hangouts.google.com/call/5myk3mipjzertv3hdgret7r424a))
@@ -80,6 +65,21 @@
 * [2015.11.09(月) 21:30](http://connpass.com/event/22043/)
 * [2015.10.26(月) 21:30](http://connpass.com/event/21352/)
 * [2015.10.12(月) 21:30](http://connpass.com/event/20846/), [ホワイトボード](https://whiteboardfox.com/44247-0121-4813)
+
+## [IKE 数学勉強会](http://ikemath.connpass.com/)
+
+【打切】オンラインで学ぶ微分方程式入門 ([Skype](https://join.skype.com/wOUrCx6gY9oG), [ハングアウト](https://hangouts.google.com/call/jes6bwljqdeyb2mihtyi563co4a))
+
+* ~~[2015.12.10(木) 21:00](http://ikemath.connpass.com/event/23509/)~~【中止】
+* [2015.11.26(木) 21:00](http://ikemath.connpass.com/event/22838/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151126.png)
+* [2015.11.12(木) 21:00](http://ikemath.connpass.com/event/22211/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151112.png)
+* [2015.10.29(木) 21:00](http://ikemath.connpass.com/event/21532/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151029.png)
+* [2015.10.15(木) 21:00](http://ikemath.connpass.com/event/21005/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151015.png)
+
+【休止】線形代数下読み ([Skype](https://join.skype.com/vYka2ga))
+
+* [2015.09.22(火) 20:00](http://ikemath.connpass.com/event/20165/), [ホワイトボード](https://whiteboardfox.com/43243-5305-3468) ([PNG](https://github.com/7shi/study/blob/master/linear/20150922.png))
+* 2015.09.07(月) 22:00, [ホワイトボード](https://whiteboardfox.com/42833-1904-1774) ([PNG](https://github.com/7shi/study/blob/master/linear/20150907.png))
 
 ## 謝辞
 
