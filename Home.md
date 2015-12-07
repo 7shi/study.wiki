@@ -21,6 +21,10 @@
 * [2015.09.15(火) 21:00](http://ikeph.connpass.com/event/20062/), [ホワイトボード](https://whiteboardfox.com/43001-6797-4482) ([PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png))
 * 2015.09.09(水) 21:00, [ホワイトボード](https://whiteboardfox.com/42963-1842-9474) ([PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png))
 
+変分問題 読書会
+
+* [2015.12.11(金) 20:00](http://ikeph.connpass.com/event/23943/)
+
 番外編（場の古典論）
 
 * 2015.11.29(日) 13:30 [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/fields/20151129.png)
