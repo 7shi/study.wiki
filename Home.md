@@ -23,7 +23,7 @@
 
 変分問題 読書会
 
-* [2015.12.11(金) 20:00](http://ikeph.connpass.com/event/23943/)
+* [2015.12.11(金) 20:00](http://ikeph.connpass.com/event/23943/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/varcalc/20151211.png)
 
 番外編（場の古典論）
 
