@@ -29,16 +29,16 @@
 
 番外編（場の古典論）
 
-* 2015.11.29(日) 13:30 [PNG](https://github.com/7shi/study/blob/master/fields/20151129.png)
-* 2015.11.23(月) 20:00 [PNG](https://github.com/7shi/study/blob/master/fields/20151123.png)
-* 2015.11.20(金) 21:00 [PNG](https://github.com/7shi/study/blob/master/fields/20151120.png)
-* 2015.11.03(火) 21:00 [PNG](https://github.com/7shi/study/blob/master/fields/20151103.png)
-* 2015.10.20(火) 21:00 [ホワイトボード](https://whiteboardfox.com/45570-4493-7877) ([PNG](https://github.com/7shi/study/blob/master/fields/20151020.png))
+* 2015.11.29(日) 13:30, [PNG](https://github.com/7shi/study/blob/master/fields/20151129.png)
+* 2015.11.23(月) 20:00, [PNG](https://github.com/7shi/study/blob/master/fields/20151123.png)
+* 2015.11.20(金) 21:00, [PNG](https://github.com/7shi/study/blob/master/fields/20151120.png)
+* 2015.11.03(火) 21:00, [PNG](https://github.com/7shi/study/blob/master/fields/20151103.png)
+* 2015.10.20(火) 21:00, [ホワイトボード](https://whiteboardfox.com/45570-4493-7877) ([PNG](https://github.com/7shi/study/blob/master/fields/20151020.png))
 
 番外編（量子情報）
 
-* 2015.10.08(木) 20:00 [ホワイトボード](https://whiteboardfox.com/44757-3045-8894) ([PNG](https://github.com/7shi/study/blob/master/qinfo/20151008.png))
-* 2015.10.06(火) 20:00 [ホワイトボード](https://whiteboardfox.com/44597-9807-2465) ([PNG](https://github.com/7shi/study/blob/master/qinfo/20151006.png))
+* 2015.10.08(木) 20:00, [ホワイトボード](https://whiteboardfox.com/44757-3045-8894) ([PNG](https://github.com/7shi/study/blob/master/qinfo/20151008.png))
+* 2015.10.06(火) 20:00, [ホワイトボード](https://whiteboardfox.com/44597-9807-2465) ([PNG](https://github.com/7shi/study/blob/master/qinfo/20151006.png))
 
 【完了】初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k), [ハングアウト](https://hangouts.google.com/call/lbovqosh7hrb43wuevgyyd53yqa))
 
