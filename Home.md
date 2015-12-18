@@ -13,9 +13,9 @@
 
 量子力学下読み ([Skype](https://join.skype.com/AQLp7p3), [ハングアウト](https://hangouts.google.com/call/5myk3mipjzertv3hdgret7r424a))
 
-* [2015.12.17(木) 21:00](http://ikeph.connpass.com/event/23785/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/quantum/20151217.png)
-* [2015.11.24(火) 21:00](http://ikeph.connpass.com/event/22730/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/quantum/20151124.png)
-* [2015.11.10(火) 21:00](http://ikeph.connpass.com/event/22107/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/quantum/20151110.png)
+* [2015.12.17(木) 21:00](http://ikeph.connpass.com/event/23785/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151217.png)
+* [2015.11.24(火) 21:00](http://ikeph.connpass.com/event/22730/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151124.png)
+* [2015.11.10(火) 21:00](http://ikeph.connpass.com/event/22107/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151110.png)
 * [2015.10.27(火) 21:00](http://ikeph.connpass.com/event/21559/), [ホワイトボード](https://whiteboardfox.com/45259-3873-5590) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151027.png))
 * [2015.10.13(火) 21:00](http://ikeph.connpass.com/event/20893/), [ホワイトボード](https://whiteboardfox.com/43401-9127-8079) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151013.png))
 * [2015.10.01(木) 21:00](http://ikeph.connpass.com/event/20276/), [ホワイトボード](https://whiteboardfox.com/44283-4468-4971) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151001.png))
@@ -25,14 +25,14 @@
 変分問題 読書会
 
 * [2015.12.23(水) 18:00](http://ikeph.connpass.com/event/24156/)
-* [2015.12.11(金) 20:00](http://ikeph.connpass.com/event/23943/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/varcalc/20151211.png)
+* [2015.12.11(金) 20:00](http://ikeph.connpass.com/event/23943/), [PNG](https://github.com/7shi/study/blob/master/varcalc/20151211.png)
 
 番外編（場の古典論）
 
-* 2015.11.29(日) 13:30 [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/fields/20151129.png)
-* 2015.11.23(月) 20:00 [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/fields/20151123.png)
-* 2015.11.20(金) 21:00 [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/fields/20151120.png)
-* 2015.11.03(火) 21:00 [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/fields/20151103.png)
+* 2015.11.29(日) 13:30 [PNG](https://github.com/7shi/study/blob/master/fields/20151129.png)
+* 2015.11.23(月) 20:00 [PNG](https://github.com/7shi/study/blob/master/fields/20151123.png)
+* 2015.11.20(金) 21:00 [PNG](https://github.com/7shi/study/blob/master/fields/20151120.png)
+* 2015.11.03(火) 21:00 [PNG](https://github.com/7shi/study/blob/master/fields/20151103.png)
 * 2015.10.20(火) 21:00 [ホワイトボード](https://whiteboardfox.com/45570-4493-7877) ([PNG](https://github.com/7shi/study/blob/master/fields/20151020.png))
 
 番外編（量子情報）
@@ -43,7 +43,7 @@
 【完了】初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k), [ハングアウト](https://hangouts.google.com/call/lbovqosh7hrb43wuevgyyd53yqa))
 
 * [2015.11.13(金) 19:30](http://ikeph.connpass.com/event/21934/), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341) ([PNG](https://github.com/7shi/study/blob/master/amech/20151113.png))
-* [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/amech/20151022.png)
+* [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [PNG](https://github.com/7shi/study/blob/master/amech/20151022.png)
 * [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133) ([PNG](https://github.com/7shi/study/blob/master/amech/20150924.png))
 
 ## [マルコフ連鎖モンテカルロ法とその周辺 読書会](http://readmcmc.connpass.com/)
@@ -51,8 +51,8 @@
 マルコフ連鎖モンテカルロ法とその周辺 読書会 ([Skype](https://join.skype.com/yPXtM0JTwUUb), [ハングアウト](https://hangouts.google.com/call/4gt2nda6xj5jj7w26v6q4ragnma))
 
 * [2015.12.22(火) 23:00](http://readmcmc.connpass.com/event/24037/)
-* [2015.12.08(火) 23:00](http://readmcmc.connpass.com/event/23719/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/mcmc/20151208.png)
-* [2015.12.01(火) 23:00](http://readmcmc.connpass.com/event/23328/), [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/mcmc/20151201.png)
+* [2015.12.08(火) 23:00](http://readmcmc.connpass.com/event/23719/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151208.png)
+* [2015.12.01(火) 23:00](http://readmcmc.connpass.com/event/23328/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151201.png)
 
 ## [初級ラテン語勉強会](http://connpass.com/series/372/)
 
@@ -79,10 +79,10 @@
 【打切】オンラインで学ぶ微分方程式入門 ([Skype](https://join.skype.com/wOUrCx6gY9oG), [ハングアウト](https://hangouts.google.com/call/jes6bwljqdeyb2mihtyi563co4a))
 
 * ~~[2015.12.10(木) 21:00](http://ikemath.connpass.com/event/23509/)~~【中止】
-* [2015.11.26(木) 21:00](http://ikemath.connpass.com/event/22838/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151126.png)
-* [2015.11.12(木) 21:00](http://ikemath.connpass.com/event/22211/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151112.png)
-* [2015.10.29(木) 21:00](http://ikemath.connpass.com/event/21532/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151029.png)
-* [2015.10.15(木) 21:00](http://ikemath.connpass.com/event/21005/) [ホワイトボード (PNG)](https://github.com/7shi/study/blob/master/diff/20151015.png)
+* [2015.11.26(木) 21:00](http://ikemath.connpass.com/event/22838/), [PNG](https://github.com/7shi/study/blob/master/diff/20151126.png)
+* [2015.11.12(木) 21:00](http://ikemath.connpass.com/event/22211/), [PNG](https://github.com/7shi/study/blob/master/diff/20151112.png)
+* [2015.10.29(木) 21:00](http://ikemath.connpass.com/event/21532/), [PNG](https://github.com/7shi/study/blob/master/diff/20151029.png)
+* [2015.10.15(木) 21:00](http://ikemath.connpass.com/event/21005/), [PNG](https://github.com/7shi/study/blob/master/diff/20151015.png)
 
 【休止】線形代数下読み ([Skype](https://join.skype.com/vYka2ga))
 
