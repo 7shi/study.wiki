@@ -13,7 +13,7 @@
 
 量子力学下読み ([Skype](https://join.skype.com/AQLp7p3), [ハングアウト](https://hangouts.google.com/call/5myk3mipjzertv3hdgret7r424a))
 
-* 2016.01.12(火) 21:00
+* [2016.01.12(火) 21:00](http://ikeph.connpass.com/event/24583/)
 * [2015.12.22(火) 21:00](http://ikeph.connpass.com/event/24285/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151222.png)
 * [2015.12.17(木) 21:00](http://ikeph.connpass.com/event/23785/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151217.png)
 * [2015.11.24(火) 21:00](http://ikeph.connpass.com/event/22730/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151124.png)
