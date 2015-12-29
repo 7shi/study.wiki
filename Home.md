@@ -26,7 +26,8 @@
 
 変分問題 読書会
 
-* [2015.12.28(月) 20:00](http://ikeph.connpass.com/event/24596/)
+* [2016.01.08(金) 20:00](http://ikeph.connpass.com/event/24878/)
+* [2015.12.28(月) 20:00](http://ikeph.connpass.com/event/24596/), [PNG](https://github.com/7shi/study/blob/master/varcalc/20151228.png)
 * [2015.12.23(水) 18:00](http://ikeph.connpass.com/event/24156/), [PNG](https://github.com/7shi/study/blob/master/varcalc/20151223.png)
 * [2015.12.11(金) 20:00](http://ikeph.connpass.com/event/23943/), [PNG](https://github.com/7shi/study/blob/master/varcalc/20151211.png)
 
