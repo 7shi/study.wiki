@@ -54,6 +54,7 @@
 
 マルコフ連鎖モンテカルロ法とその周辺 読書会 ([Skype](https://join.skype.com/yPXtM0JTwUUb), [ハングアウト](https://hangouts.google.com/call/4gt2nda6xj5jj7w26v6q4ragnma))
 
+* [2016.01.19(火) 23:00](http://readmcmc.connpass.com/event/25398/)
 * [2016.01.12(火) 23:00](http://readmcmc.connpass.com/event/24586/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160112.png)
 * [2015.12.22(火) 23:00](http://readmcmc.connpass.com/event/24037/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151222.png)
 * [2015.12.08(火) 23:00](http://readmcmc.connpass.com/event/23719/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151208.png)
