@@ -13,7 +13,7 @@
 
 量子力学下読み ([Skype](https://join.skype.com/AQLp7p3), [ハングアウト](https://hangouts.google.com/call/5myk3mipjzertv3hdgret7r424a))
 
-* [2016.01.12(火) 21:00](http://ikeph.connpass.com/event/24583/)
+* [2016.01.12(火) 21:00](http://ikeph.connpass.com/event/24583/), [PNG](https://github.com/7shi/study/blob/master/quantum/20160112.png)
 * [2015.12.22(火) 21:00](http://ikeph.connpass.com/event/24285/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151222.png)
 * [2015.12.17(木) 21:00](http://ikeph.connpass.com/event/23785/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151217.png)
 * [2015.11.24(火) 21:00](http://ikeph.connpass.com/event/22730/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151124.png)
@@ -26,7 +26,7 @@
 
 変分問題 読書会
 
-* [2016.01.08(金) 20:00](http://ikeph.connpass.com/event/24878/)
+* [2016.01.23(土) 18:00](http://ikeph.connpass.com/event/25227/)
 * [2015.12.28(月) 20:00](http://ikeph.connpass.com/event/24596/), [PNG](https://github.com/7shi/study/blob/master/varcalc/20151228.png)
 * [2015.12.23(水) 18:00](http://ikeph.connpass.com/event/24156/), [PNG](https://github.com/7shi/study/blob/master/varcalc/20151223.png)
 * [2015.12.11(金) 20:00](http://ikeph.connpass.com/event/23943/), [PNG](https://github.com/7shi/study/blob/master/varcalc/20151211.png)
@@ -54,7 +54,7 @@
 
 マルコフ連鎖モンテカルロ法とその周辺 読書会 ([Skype](https://join.skype.com/yPXtM0JTwUUb), [ハングアウト](https://hangouts.google.com/call/4gt2nda6xj5jj7w26v6q4ragnma))
 
-* [2016.01.12(火) 23:00](http://readmcmc.connpass.com/event/24586/)
+* [2016.01.12(火) 23:00](http://readmcmc.connpass.com/event/24586/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160112.png)
 * [2015.12.22(火) 23:00](http://readmcmc.connpass.com/event/24037/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151222.png)
 * [2015.12.08(火) 23:00](http://readmcmc.connpass.com/event/23719/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151208.png)
 * [2015.12.01(火) 23:00](http://readmcmc.connpass.com/event/23328/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151201.png)
