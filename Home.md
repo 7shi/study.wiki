@@ -34,6 +34,7 @@
 
 番外編（場の古典論）
 
+* 2016.01.23(土) 20:30, [ホワイトボード（1）](https://whiteboardfox.com/51374-2407-6533), [ホワイトボード（3）](https://whiteboardfox.com/51420-2487-5205), ([PNG](https://github.com/7shi/study/blob/master/fields/20160123.png))
 * 2016.01.22(金) 22:00, [ホワイトボード（後半）](https://whiteboardfox.com/51379-5954-3576) ([PNG](https://github.com/7shi/study/blob/master/fields/20160122.png))
 * 2016.01.19(火) 21:00, [PNG](https://github.com/7shi/study/blob/master/fields/20160119.png)
 * 2015.11.29(日) 13:30, [PNG](https://github.com/7shi/study/blob/master/fields/20151129.png)
