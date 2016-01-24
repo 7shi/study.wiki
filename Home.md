@@ -19,11 +19,11 @@
 * [2015.12.17(木) 21:00](http://ikeph.connpass.com/event/23785/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151217.png)
 * [2015.11.24(火) 21:00](http://ikeph.connpass.com/event/22730/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151124.png)
 * [2015.11.10(火) 21:00](http://ikeph.connpass.com/event/22107/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151110.png)
-* [2015.10.27(火) 21:00](http://ikeph.connpass.com/event/21559/), [ホワイトボード](https://whiteboardfox.com/45259-3873-5590) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151027.png))
-* [2015.10.13(火) 21:00](http://ikeph.connpass.com/event/20893/), [ホワイトボード](https://whiteboardfox.com/43401-9127-8079) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151013.png))
-* [2015.10.01(木) 21:00](http://ikeph.connpass.com/event/20276/), [ホワイトボード](https://whiteboardfox.com/44283-4468-4971) ([PNG](https://github.com/7shi/study/blob/master/quantum/20151001.png))
-* [2015.09.15(火) 21:00](http://ikeph.connpass.com/event/20062/), [ホワイトボード](https://whiteboardfox.com/43001-6797-4482) ([PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png))
-* 2015.09.09(水) 21:00, [ホワイトボード](https://whiteboardfox.com/42963-1842-9474) ([PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png))
+* [2015.10.27(火) 21:00](http://ikeph.connpass.com/event/21559/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151027.png), [ホワイトボード](https://whiteboardfox.com/45259-3873-5590)
+* [2015.10.13(火) 21:00](http://ikeph.connpass.com/event/20893/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151013.png), [ホワイトボード](https://whiteboardfox.com/43401-9127-8079)
+* [2015.10.01(木) 21:00](http://ikeph.connpass.com/event/20276/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151001.png), [ホワイトボード](https://whiteboardfox.com/44283-4468-4971)
+* [2015.09.15(火) 21:00](http://ikeph.connpass.com/event/20062/), [PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png), [ホワイトボード](https://whiteboardfox.com/43001-6797-4482)
+* 2015.09.09(水) 21:00, [PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png), [ホワイトボード](https://whiteboardfox.com/42963-1842-9474)
 
 変分問題 読書会
 
@@ -34,25 +34,25 @@
 
 番外編（場の古典論）
 
-* 2016.01.23(土) 20:30, [ホワイトボード（1）](https://whiteboardfox.com/51374-2407-6533), [ホワイトボード（3）](https://whiteboardfox.com/51420-2487-5205), ([PNG](https://github.com/7shi/study/blob/master/fields/20160123.png))
-* 2016.01.22(金) 22:00, [ホワイトボード（後半）](https://whiteboardfox.com/51379-5954-3576) ([PNG](https://github.com/7shi/study/blob/master/fields/20160122.png))
+* 2016.01.23(土) 20:30, [PNG](https://github.com/7shi/study/blob/master/fields/20160123.png), [ホワイトボード（1/3）](https://whiteboardfox.com/51374-2407-6533), [ホワイトボード（3/3）](https://whiteboardfox.com/51420-2487-5205)
+* 2016.01.22(金) 22:00, [PNG](https://github.com/7shi/study/blob/master/fields/20160122.png), [ホワイトボード（2/2）](https://whiteboardfox.com/51379-5954-3576)
 * 2016.01.19(火) 21:00, [PNG](https://github.com/7shi/study/blob/master/fields/20160119.png)
 * 2015.11.29(日) 13:30, [PNG](https://github.com/7shi/study/blob/master/fields/20151129.png)
 * 2015.11.23(月) 20:00, [PNG](https://github.com/7shi/study/blob/master/fields/20151123.png)
 * 2015.11.20(金) 21:00, [PNG](https://github.com/7shi/study/blob/master/fields/20151120.png)
 * 2015.11.03(火) 21:00, [PNG](https://github.com/7shi/study/blob/master/fields/20151103.png)
-* 2015.10.20(火) 21:00, [ホワイトボード](https://whiteboardfox.com/45570-4493-7877) ([PNG](https://github.com/7shi/study/blob/master/fields/20151020.png))
+* 2015.10.20(火) 21:00, [PNG](https://github.com/7shi/study/blob/master/fields/20151020.png), [ホワイトボード](https://whiteboardfox.com/45570-4493-7877)
 
 番外編（量子情報）
 
-* 2015.10.08(木) 20:00, [ホワイトボード](https://whiteboardfox.com/44757-3045-8894) ([PNG](https://github.com/7shi/study/blob/master/qinfo/20151008.png))
-* 2015.10.06(火) 20:00, [ホワイトボード](https://whiteboardfox.com/44597-9807-2465) ([PNG](https://github.com/7shi/study/blob/master/qinfo/20151006.png))
+* 2015.10.08(木) 20:00, [PNG](https://github.com/7shi/study/blob/master/qinfo/20151008.png), [ホワイトボード](https://whiteboardfox.com/44757-3045-8894)
+* 2015.10.06(火) 20:00, [PNG](https://github.com/7shi/study/blob/master/qinfo/20151006.png), [ホワイトボード](https://whiteboardfox.com/44597-9807-2465)
 
 【完了】初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k), [ハングアウト](https://hangouts.google.com/call/lbovqosh7hrb43wuevgyyd53yqa))
 
-* [2015.11.13(金) 19:30](http://ikeph.connpass.com/event/21934/), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341) ([PNG](https://github.com/7shi/study/blob/master/amech/20151113.png))
+* [2015.11.13(金) 19:30](http://ikeph.connpass.com/event/21934/), [PNG](https://github.com/7shi/study/blob/master/amech/20151113.png), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341)
 * [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [PNG](https://github.com/7shi/study/blob/master/amech/20151022.png)
-* [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133) ([PNG](https://github.com/7shi/study/blob/master/amech/20150924.png))
+* [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [PNG](https://github.com/7shi/study/blob/master/amech/20150924.png), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133)
 
 ## [マルコフ連鎖モンテカルロ法とその周辺 読書会](http://readmcmc.connpass.com/)
 
@@ -74,9 +74,9 @@
 * [2015.11.30(月) 21:30](http://connpass.com/event/23319/)
 * [2015.11.16(月) 21:30](http://connpass.com/event/22381/)
 * [2015.11.02(月) 21:30](http://connpass.com/event/21730/)
-* [2015.10.19(月) 21:30](http://connpass.com/event/21074/), [ホワイトボード](https://whiteboardfox.com/44548-1102-6906) ([PNG](https://github.com/7shi/study/blob/master/latin/20151019.png))
-* [2015.10.05(月) 21:00](http://connpass.com/event/20845/), [ホワイトボード](https://whiteboardfox.com/44235-2447-9766) ([PNG](https://github.com/7shi/study/blob/master/latin/20151005.png))
-* [2015.09.26(土) 22:00](http://connpass.com/event/20487/), [ホワイトボード](https://whiteboardfox.com/43630-2983-0657) ([PNG](https://github.com/7shi/study/blob/master/latin/20150927.png))
+* [2015.10.19(月) 21:30](http://connpass.com/event/21074/), [PNG](https://github.com/7shi/study/blob/master/latin/20151019.png), [ホワイトボード](https://whiteboardfox.com/44548-1102-6906)
+* [2015.10.05(月) 21:00](http://connpass.com/event/20845/), [PNG](https://github.com/7shi/study/blob/master/latin/20151005.png), [ホワイトボード](https://whiteboardfox.com/44235-2447-9766)
+* [2015.09.26(土) 22:00](http://connpass.com/event/20487/), [PNG](https://github.com/7shi/study/blob/master/latin/20150927.png), [ホワイトボード](https://whiteboardfox.com/43630-2983-0657)
 
 新・初級ラテン語リーディング ([Skype](https://join.skype.com/A37yyy2), [ハングアウト](https://hangouts.google.com/call/emeu3vpe5t4kabi3i4ylm56jhma))
 
@@ -85,7 +85,7 @@
 * [2015.12.07(月) 21:30](http://connpass.com/event/23320/)
 * [2015.11.09(月) 21:30](http://connpass.com/event/22043/)
 * [2015.10.26(月) 21:30](http://connpass.com/event/21352/)
-* [2015.10.12(月) 21:30](http://connpass.com/event/20846/), [ホワイトボード](https://whiteboardfox.com/44247-0121-4813)([PNG](https://github.com/7shi/study/blob/master/latin/20151012.png))
+* [2015.10.12(月) 21:30](http://connpass.com/event/20846/), [PNG](https://github.com/7shi/study/blob/master/latin/20151012.png), [ホワイトボード](https://whiteboardfox.com/44247-0121-4813)
 
 ## [IKE 数学勉強会](http://ikemath.connpass.com/)
 
@@ -99,8 +99,8 @@
 
 【休止】線形代数下読み ([Skype](https://join.skype.com/vYka2ga))
 
-* [2015.09.22(火) 20:00](http://ikemath.connpass.com/event/20165/), [ホワイトボード](https://whiteboardfox.com/43243-5305-3468) ([PNG](https://github.com/7shi/study/blob/master/linear/20150922.png))
-* 2015.09.07(月) 22:00, [ホワイトボード](https://whiteboardfox.com/42833-1904-1774) ([PNG](https://github.com/7shi/study/blob/master/linear/20150907.png))
+* [2015.09.22(火) 20:00](http://ikemath.connpass.com/event/20165/), [PNG](https://github.com/7shi/study/blob/master/linear/20150922.png), [ホワイトボード](https://whiteboardfox.com/43243-5305-3468)
+* 2015.09.07(月) 22:00, [PNG](https://github.com/7shi/study/blob/master/linear/20150907.png), [ホワイトボード](https://whiteboardfox.com/42833-1904-1774)
 
 ## 謝辞
 
