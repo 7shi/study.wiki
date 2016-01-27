@@ -8,7 +8,7 @@
 2. 当日の時間前までに[グループ](https://join.skype.com/AQLp7p3)に接続してください。（当日のトラブルを避けるため、事前に一度接続をテストしておいてください。上記グループには常時接続できます。オンラインのメンバーは時間帯によっては誰もいないかもしれませんが）
 3. 板書はWeb上のホワイトボードで行います。URLは当日Skypeで通知します。
 
-※ 必須ではありませんが、Skype障害時の予備として[Google ハングアウト](https://hangouts.google.com/)の準備があればベターです。（[接続先](https://hangouts.google.com/call/5myk3mipjzertv3hdgret7r424a)）
+※ 必須ではありませんが、Skype障害時の予備として[Google ハングアウト](https://hangouts.google.com/)（[接続先](https://hangouts.google.com/call/5myk3mipjzertv3hdgret7r424a)）の準備があればベターです。
 
 ## トラブルシューティング
 
