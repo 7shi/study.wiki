@@ -57,6 +57,7 @@
 
 初級ラテン語勉強会 ([Skype](https://join.skype.com/A37yyy2), [ハングアウト](https://hangouts.google.com/call/emeu3vpe5t4kabi3i4ylm56jhma))
 
+* [2016.02.08(月) 21:30](http://connpass.com/event/26152/)
 * [2016.01.11(月) 21:30](http://connpass.com/event/24256/)
 * [2015.12.14(月) 21:30](http://connpass.com/event/23658/)
 * [2015.11.30(月) 21:30](http://connpass.com/event/23319/)
