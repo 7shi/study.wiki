@@ -11,19 +11,7 @@
 
 ## [江戸川物理学勉強会](http://ikeph.connpass.com/)
 
-量子力学下読み ([Skype](https://join.skype.com/AQLp7p3), [ハングアウト](https://hangouts.google.com/call/5myk3mipjzertv3hdgret7r424a))
-
-* [2016.01.26(火) 21:00](http://ikeph.connpass.com/event/25397/)
-* [2016.01.12(火) 21:00](http://ikeph.connpass.com/event/24583/), [PNG](https://github.com/7shi/study/blob/master/quantum/20160112.png)
-* [2015.12.22(火) 21:00](http://ikeph.connpass.com/event/24285/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151222.png)
-* [2015.12.17(木) 21:00](http://ikeph.connpass.com/event/23785/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151217.png)
-* [2015.11.24(火) 21:00](http://ikeph.connpass.com/event/22730/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151124.png)
-* [2015.11.10(火) 21:00](http://ikeph.connpass.com/event/22107/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151110.png)
-* [2015.10.27(火) 21:00](http://ikeph.connpass.com/event/21559/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151027.png), [ホワイトボード](https://whiteboardfox.com/45259-3873-5590)
-* [2015.10.13(火) 21:00](http://ikeph.connpass.com/event/20893/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151013.png), [ホワイトボード](https://whiteboardfox.com/43401-9127-8079)
-* [2015.10.01(木) 21:00](http://ikeph.connpass.com/event/20276/), [PNG](https://github.com/7shi/study/blob/master/quantum/20151001.png), [ホワイトボード](https://whiteboardfox.com/44283-4468-4971)
-* [2015.09.15(火) 21:00](http://ikeph.connpass.com/event/20062/), [PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png), [ホワイトボード](https://whiteboardfox.com/43001-6797-4482)
-* 2015.09.09(水) 21:00, [PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png), [ホワイトボード](https://whiteboardfox.com/42963-1842-9474)
+[量子力学 下読み会](quantum) ([Skype](https://join.skype.com/AQLp7p3), [ハングアウト](https://hangouts.google.com/call/5myk3mipjzertv3hdgret7r424a))
 
 変分問題 読書会
 
