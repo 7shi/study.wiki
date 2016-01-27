@@ -11,7 +11,7 @@
 
 ## [江戸川物理学勉強会](http://ikeph.connpass.com/)
 
-[量子力学 下読み会](quantum) ([Skype](https://join.skype.com/AQLp7p3), [ハングアウト](https://hangouts.google.com/call/5myk3mipjzertv3hdgret7r424a))
+[量子力学 下読み会](quantum)
 
 変分問題 読書会
 
