@@ -6,7 +6,7 @@
 
 [Skype](http://www.skype.com/ja/)をインストールして、次のリンクを開いてください。
 
-* Skypeグループへのリンク: [量子力学下読み](https://join.skype.com/AQLp7p3)
+* Skypeグループへのリンク → [量子力学下読み](https://join.skype.com/AQLp7p3)
 
 リンクがうまく開けない時は[トラブルシューティング](skype)を参照してください。
 
