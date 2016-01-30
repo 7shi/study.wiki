@@ -1,0 +1,61 @@
+# 江戸川物理学勉強会 場の古典論 下読み会
+
+この会は、どうしても勉強会本番『[江戸川物理学勉強会](http://ikeph.connpass.com/) 場の古典論を読む会』に日程が合わない人のための代替手段です。講師が勉強会のために下読みする場を公開にするものですが、席数も限られ、講師もこの席では基本的に予習してきていませんので、一般の方は極力勉強会本番へのご参加をお願いします。
+
+# 参加方法
+
+[Skype](http://www.skype.com/ja/)をインストールして、次のリンクを開いてください。
+
+* Skypeグループへのリンク → [場の古典論下読み](https://join.skype.com/KKbCYnD5vC8r)
+
+リンクがうまく開けない時は[トラブルシューティング](skype)を参照してください。
+
+当日のトラブルを避けるため、事前に一度接続をテストしておいてください。
+上記グループには常時接続できますが、時間帯によっては誰もいないかもしれません。
+
+# テキスト
+
+[場の古典論―電気力学,特殊および一般相対性理論 (ランダウ=リフシッツ理論物理学教程)](http://www.amazon.co.jp/dp/448901161X)
+
+# 開催履歴
+
+不定期開催です。本番前に数回行います。
+
+回  |日時|ボード|ページ|章  |セクション
+----|----|----|-----:|----|----------
+4''''|2016.01.31 14:00||37|第2章 相対論的力学|§11. 粒子の崩壊 (問題 2)
+4'''|2016.01.30 20:00|[PNG](https://github.com/7shi/study/blob/master/fields/20160130.png)|35|第2章 相対論的力学|
+4''|2016.01.23 20:30|[PNG](https://github.com/7shi/study/blob/master/fields/20160123.png) [ソース1](https://whiteboardfox.com/51374-2407-6533) [ソース3](https://whiteboardfox.com/51420-2487-5205)||第2章 相対論的力学|
+4'|2016.01.22 22:00|[PNG](https://github.com/7shi/study/blob/master/fields/20160122.png) [ソース2](https://whiteboardfox.com/51379-5954-3576)||第2章 相対論的力学|
+4|2016.01.19 21:00|[PNG](https://github.com/7shi/study/blob/master/fields/20160119.png)||第2章 相対論的力学|
+2''|2015.11.29 13:30|[PNG](https://github.com/7shi/study/blob/master/fields/20151129.png)||第1章 相対性原理|
+2'|2015.11.23 20:00|[PNG](https://github.com/7shi/study/blob/master/fields/20151123.png)||第1章 相対性原理|
+2|2015.11.20 21:00|[PNG](https://github.com/7shi/study/blob/master/fields/20151120.png)||第1章 相対性原理|
+1'|2015.11.03 21:00|[PNG](https://github.com/7shi/study/blob/master/fields/20151103.png)||第1章 相対性原理|
+1|2015.10.20 21:00|[PNG](https://github.com/7shi/study/blob/master/fields/20151020.png) [ソース](https://whiteboardfox.com/45570-4493-7877)||第1章 相対性原理|§1. 相互作用の伝播速度
+
+# 謝辞
+
+[Skype数学勉強会](http://www52.atwiki.jp/sms20120113/)さんの手法を参考にさせていただきました。
+
+# その他
+
+勉強会のGoogleグループがあります。
+
+* https://groups.google.com/forum/#!forum/ikeph
+
+量子力学の勉強会を開催しています。
+
+* [江戸川物理学勉強会](http://ikeph.connpass.com/)
+
+量子力学の応用として、量子コンピュータの勉強会が開催されています。
+
+* [量子情報勉強会](http://connpass.com/series/503/)
+
+同講師による勉強会については以下をご参照ください。
+
+* [gm3d2さんのプロフィール（主催イベント一覧）](http://connpass.com/user/gm3d2/open/)
+
+Skypeを使った勉強会の開催履歴です。
+
+* https://github.com/7shi/study/wiki
