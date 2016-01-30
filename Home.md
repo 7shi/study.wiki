@@ -4,11 +4,13 @@
 
 お問い合わせは[@7shi](https://twitter.com/7shi)までお願いします。
 
-ホワイトボードのサービスは以下を状況に応じて使い分けます。下に行くほど高機能ですが制限がきつくなります。
+ホワイトボードのサービスは以下を状況に応じて使い分けます。
 
-* https://whiteboardfox.com/ 参加登録不要、10人まで
-* https://idroo.com/ 書き込みに参加登録が必要、閲覧だけなら不要
-* https://realtimeboard.com/ 参加登録必須、3人まで
+URL|参加登録|人数制限
+----|----|----
+https://whiteboardfox.com/|不要|10人
+https://idroo.com/|書き込みのみ（閲覧のみ不要）|無制限
+https://realtimeboard.com/|必要|3人
 
 ## [江戸川物理学勉強会](http://ikeph.connpass.com/)
 
