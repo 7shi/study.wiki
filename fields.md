@@ -25,14 +25,14 @@
 ----|----|----|---:|----|----
 4''''|2016.01.31 14:00||37|2-11|粒子の崩壊 (問題 2)
 4'''|2016.01.30 20:00|[PNG](https://github.com/7shi/study/blob/master/fields/20160130.png)|35|2-11|粒子の崩壊 (途中)
-4''|2016.01.23 20:30|[PNG](https://github.com/7shi/study/blob/master/fields/20160123.png) [ソース1](https://whiteboardfox.com/51374-2407-6533) [ソース3](https://whiteboardfox.com/51420-2487-5205)|33|2-10|分布関数の変換
-4'|2016.01.22 22:00|[PNG](https://github.com/7shi/study/blob/master/fields/20160122.png) [ソース2](https://whiteboardfox.com/51379-5954-3576)|28|2-9|エネルギーと運動量
+4''|2016.01.23 20:30|[PNG](https://github.com/7shi/study/blob/master/fields/20160123.png) ([1](https://whiteboardfox.com/51374-2407-6533),[3](https://whiteboardfox.com/51420-2487-5205))|33|2-10|分布関数の変換
+4'|2016.01.22 22:00|[PNG](https://github.com/7shi/study/blob/master/fields/20160122.png) ([2](https://whiteboardfox.com/51379-5954-3576))|28|2-9|エネルギーと運動量
 4|2016.01.19 21:00|[PNG](https://github.com/7shi/study/blob/master/fields/20160119.png)|27|2-8|最小作用の原理
 2''|2015.11.29 13:30|[PNG](https://github.com/7shi/study/blob/master/fields/20151129.png)|20|1-6|4元ベクトル (途中)
 2'|2015.11.23 20:00|[PNG](https://github.com/7shi/study/blob/master/fields/20151123.png)|18|1-6|4元ベクトル (途中)
 2|2015.11.20 21:00|[PNG](https://github.com/7shi/study/blob/master/fields/20151120.png)|16|1-6|4元ベクトル
 1'|2015.11.03 21:00|[PNG](https://github.com/7shi/study/blob/master/fields/20151103.png)|8|1-3|固有時間
-1|2015.10.20 21:00|[PNG](https://github.com/7shi/study/blob/master/fields/20151020.png) [ソース](https://whiteboardfox.com/45570-4493-7877)|1|1-1|相互作用の伝播速度
+1|2015.10.20 21:00|[PNG](https://github.com/7shi/study/blob/master/fields/20151020.png) ([1](https://whiteboardfox.com/45570-4493-7877))|1|1-1|相互作用の伝播速度
 
 # 謝辞
 
