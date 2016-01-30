@@ -13,12 +13,7 @@
 
 [量子力学 下読み会](quantum)
 
-変分問題 読書会
-
-* [2016.01.30(土) 13:00](http://ikeph.connpass.com/event/25947/)
-* [2015.12.28(月) 20:00](http://ikeph.connpass.com/event/24596/), [PNG](https://github.com/7shi/study/blob/master/varcalc/20151228.png)
-* [2015.12.23(水) 18:00](http://ikeph.connpass.com/event/24156/), [PNG](https://github.com/7shi/study/blob/master/varcalc/20151223.png)
-* [2015.12.11(金) 20:00](http://ikeph.connpass.com/event/23943/), [PNG](https://github.com/7shi/study/blob/master/varcalc/20151211.png)
+[変分問題 読書会](varcalc)
 
 番外編（場の古典論）
 
