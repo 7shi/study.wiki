@@ -1,0 +1,54 @@
+# 変分問題 読書会
+
+解析力学で使う変分原理について、数学的に掘り下げて勉強します。
+
+# 参加方法
+
+[Skype](http://www.skype.com/ja/)をインストールして、次のリンクを開いてください。
+
+* Skypeグループへのリンク → [変分問題 読書会](https://join.skype.com/B8oroRc1CQc0)
+
+リンクがうまく開けない時は[トラブルシューティング](skype)を参照してください。
+
+当日のトラブルを避けるため、事前に一度接続をテストしておいてください。
+上記グループには常時接続できますが、時間帯によっては誰もいないかもしれません。
+
+必要に応じてWeb上のホワイトボードのサービスを利用します。  
+書き込みにはサービスへの登録が必要ですが、閲覧のみであれば登録は不要です。
+
+* https://idroo.com/board-fsTejzkxCh
+
+# テキスト
+
+* [変分問題 共立講座21世紀の数学(12)](http://www.kyoritsu-pub.co.jp/bookdetail/9784320015647)
+
+# 開催履歴
+
+隔週で開催しますが、曜日は都合により調整します。
+
+回  |日  |ページ|章  |タイトル|資料|ボード
+---:|----|-----:|----|--------|----|--------------
+<font color="red">**今回**</font>|2016.01.30|8|1.1.2|問題 1.1.3|[1](http://www.neuro.sfc.keio.ac.jp/~masato/study/SVM/lagrange.htm)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20160130.png)
+[再4](http://ikeph.connpass.com/event/25227/)|2016.01.23|||【中止】||
+[4](http://ikeph.connpass.com/event/24878/)|2016.01.08|||【中止】||
+[3](http://ikeph.connpass.com/event/24596/)|2015.12.28|7|1.1.2|式 1.1.19|[捩率](https://ja.wikipedia.org/wiki/%E6%8D%A9%E7%8E%87)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20151228.png)
+[2](http://ikeph.connpass.com/event/24156/)|2015.12.23|4|1.1.2|臨界条件と安定性|[1](http://w3e.kanazawa-it.ac.jp/math/category/bibun/henbibun/henkan-tex.cgi?target=/math/category/bibun/henbibun/biseki_no_junnjokoukan.html)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20151223.png)
+[1](http://ikeph.connpass.com/event/23943/)|2015.12.11|1<br>i|1|種々の変分問題<br>まえがき<br>刊行にあたって|[1](http://next1.msi.sk.shibaura-it.ac.jp/SHIBAURA/2011-1/calc2(Th)/lecture5.pdf),[2](http://www.math.kobe-u.ac.jp/HOME/higuchi/h22kogi/100713.pdf),[3](http://www.phys.u-ryukyu.ac.jp/~maeno/sizensuugaku2015/lec26.html)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20151211.png)
+
+# 謝辞
+
+[Skype数学勉強会](http://www52.atwiki.jp/sms20120113/)さんの手法を参考にさせていただきました。
+
+# その他
+
+量子力学や相対論の勉強会も開催しています。
+
+* [江戸川物理学勉強会](http://ikeph.connpass.com/)
+
+量子力学の応用として、量子コンピュータの勉強会が開催されています。
+
+* [量子情報勉強会](http://connpass.com/series/503/)
+
+Skypeを使った勉強会の開催履歴です。
+
+* https://github.com/7shi/study/wiki
