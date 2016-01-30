@@ -9,7 +9,7 @@
 URL|参加登録|人数制限
 ----|----|----
 https://whiteboardfox.com/|不要|10人
-https://idroo.com/|書込に必要（閲覧のみ不要）|無制限
+https://idroo.com/|書込に必要、閲覧のみ不要|無制限
 https://realtimeboard.com/|必要|3人
 
 ## [江戸川物理学勉強会](http://ikeph.connpass.com/)
