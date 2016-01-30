@@ -4,27 +4,17 @@
 
 お問い合わせは[@7shi](https://twitter.com/7shi)までお願いします。
 
-ホワイトボードのサービスは以下の2つを状況に応じて使い分けます。
+ホワイトボードのサービスは以下を状況に応じて使い分けます。下に行くほど高機能ですが制限がきつくなります。
 
 * https://whiteboardfox.com/ 参加登録不要、10人まで
 * https://idroo.com/ 書き込みに参加登録が必要、閲覧だけなら不要
+* https://realtimeboard.com/ 参加登録必須、3人まで
 
 ## [江戸川物理学勉強会](http://ikeph.connpass.com/)
 
-[量子力学 下読み会](quantum)
-
-[変分問題 読書会](varcalc)
-
-番外編（場の古典論）
-
-* 2016.01.23(土) 20:30, [PNG](https://github.com/7shi/study/blob/master/fields/20160123.png), [ホワイトボード（1/3）](https://whiteboardfox.com/51374-2407-6533), [ホワイトボード（3/3）](https://whiteboardfox.com/51420-2487-5205)
-* 2016.01.22(金) 22:00, [PNG](https://github.com/7shi/study/blob/master/fields/20160122.png), [ホワイトボード（2/2）](https://whiteboardfox.com/51379-5954-3576)
-* 2016.01.19(火) 21:00, [PNG](https://github.com/7shi/study/blob/master/fields/20160119.png)
-* 2015.11.29(日) 13:30, [PNG](https://github.com/7shi/study/blob/master/fields/20151129.png)
-* 2015.11.23(月) 20:00, [PNG](https://github.com/7shi/study/blob/master/fields/20151123.png)
-* 2015.11.20(金) 21:00, [PNG](https://github.com/7shi/study/blob/master/fields/20151120.png)
-* 2015.11.03(火) 21:00, [PNG](https://github.com/7shi/study/blob/master/fields/20151103.png)
-* 2015.10.20(火) 21:00, [PNG](https://github.com/7shi/study/blob/master/fields/20151020.png), [ホワイトボード](https://whiteboardfox.com/45570-4493-7877)
+* [量子力学 下読み会](quantum)
+* [場の古典論 下読み会](fields)
+* [変分問題 読書会](varcalc)
 
 番外編（量子情報）
 
