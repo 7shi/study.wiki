@@ -65,6 +65,10 @@
 
 * [量子情報勉強会](http://connpass.com/series/503/)
 
+相対性理論の勉強会を開催しています。
+
+* [江戸川物理学勉強会](http://ikeph.connpass.com/)
+
 同講師による勉強会については以下をご参照ください。
 
 * [gm3d2さんのプロフィール（主催イベント一覧）](http://connpass.com/user/gm3d2/open/)
