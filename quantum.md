@@ -36,7 +36,7 @@
 [9](http://ikeph.connpass.com/event/20893/)|2015.10.13|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151013.png)([1](https://whiteboardfox.com/43401-9127-8079))|197<br>196|10<br>9.4|1次元の束縛状態と散乱<br>演習問題 9-6
 [8'](http://ikeph.connpass.com/event/20276/)|2015.10.01|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151001.png)([1](https://whiteboardfox.com/44283-4468-4971))|194|9.3.1|問い9-7
 [8](http://ikeph.connpass.com/event/20062/)|2015.09.15|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png)([1](https://whiteboardfox.com/43001-6797-4482))|187|9.3|波動関数の浸み出し
-7'|2015.09.09 21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png)([1](https://whiteboardfox.com/42963-1842-9474))|180|9.2|有限の高さのポテンシャル障壁にぶつかる波
+7'|2015.09.09|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png)([1](https://whiteboardfox.com/42963-1842-9474))|180|9.2|有限の高さのポテンシャル障壁にぶつかる波
 [7](http://ikeph.connpass.com/event/19270/)|2015.09.01|20:00||173|8.3|章末演習問題
 [6'](http://ikeph.connpass.com/event/17770/)|2015.08.17|20:00||163<br>162|8<br>7.7|分散と不確定性関係<br>章末演習問題
 [6](http://ikeph.connpass.com/event/17769/)|2015.08.07|20:00||144|7.3|直交関数系
