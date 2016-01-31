@@ -58,10 +58,6 @@ Skypeを使って、ラテン語の初級テキストを読む会です。
 [2](http://connpass.com/event/3580/)|2013.10.14|18:00|13|1|2|FAMILIA ROMANA
 [1](http://connpass.com/event/3371/)|2013.09.22|18:00|7|1|1|IMPERIVM ROMANVM
 
-## 謝辞
-
-[Skype数学勉強会](http://www52.atwiki.jp/sms20120113/)さんの手法を参考にさせていただきました。
-
 ## その他
 
 活動の成果物は以下で公開しています。（途中から）
