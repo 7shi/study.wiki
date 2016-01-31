@@ -26,15 +26,15 @@
 
 隔週で開催しますが、曜日は都合により調整します。
 
-回  |日  |P.  |章  |タイトル|資料|ボード
-----|----|---:|----|--------|----|--------------
-5|2016.02.14 13:00|12|1.2|式 1.2.12||
-[4''](http://ikeph.connpass.com/event/25947/)|2016.01.30 13:00|8|1.1.2|問題 1.1.3|[未定乗数法](http://www.neuro.sfc.keio.ac.jp/~masato/study/SVM/lagrange.htm)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20160130.png)
-[4'](http://ikeph.connpass.com/event/25227/)|2016.01.23 18:00|||【中止】||
-[4](http://ikeph.connpass.com/event/24878/)|2016.01.08 20:00|||【中止】||
-[3](http://ikeph.connpass.com/event/24596/)|2015.12.28 20:00|7|1.1.2|式 1.1.19|[捩率](https://ja.wikipedia.org/wiki/%E6%8D%A9%E7%8E%87)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20151228.png)
-[2](http://ikeph.connpass.com/event/24156/)|2015.12.23 18:00|4|1.1.2|臨界条件と安定性|[順序交換](http://w3e.kanazawa-it.ac.jp/math/category/bibun/henbibun/henkan-tex.cgi?target=/math/category/bibun/henbibun/biseki_no_junnjokoukan.html)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20151223.png)
-[1](http://ikeph.connpass.com/event/23943/)|2015.12.11 20:00|1<br>i<br>&nbsp;|1<br>&nbsp;<br>&nbsp;|種々の変分問題<br>まえがき<br>刊行にあたって|[1](http://next1.msi.sk.shibaura-it.ac.jp/SHIBAURA/2011-1/calc2(Th)/lecture5.pdf),[2](http://www.math.kobe-u.ac.jp/HOME/higuchi/h22kogi/100713.pdf),[3](http://www.phys.u-ryukyu.ac.jp/~maeno/sizensuugaku2015/lec26.html)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20151211.png)
+回|日|時|P.  |章  |タイトル|資料|ボード
+----|----|----|---:|----|--------|----|--------------
+5|2016.02.14|13:00|12|1.2|式 1.2.12||
+[4''](http://ikeph.connpass.com/event/25947/)|2016.01.30|13:00|8|1.1.2|問題 1.1.3|[未定乗数法](http://www.neuro.sfc.keio.ac.jp/~masato/study/SVM/lagrange.htm)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20160130.png)
+[4'](http://ikeph.connpass.com/event/25227/)|2016.01.23|18:00|||【中止】||
+[4](http://ikeph.connpass.com/event/24878/)|2016.01.08|20:00|||【中止】||
+[3](http://ikeph.connpass.com/event/24596/)|2015.12.28|20:00|7|1.1.2|式 1.1.19|[捩率](https://ja.wikipedia.org/wiki/%E6%8D%A9%E7%8E%87)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20151228.png)
+[2](http://ikeph.connpass.com/event/24156/)|2015.12.23|18:00|4|1.1.2|臨界条件と安定性|[順序交換](http://w3e.kanazawa-it.ac.jp/math/category/bibun/henbibun/henkan-tex.cgi?target=/math/category/bibun/henbibun/biseki_no_junnjokoukan.html)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20151223.png)
+[1](http://ikeph.connpass.com/event/23943/)|2015.12.11|20:00|1<br>i<br>&nbsp;|1<br>&nbsp;<br>&nbsp;|種々の変分問題<br>まえがき<br>刊行にあたって|[1](http://next1.msi.sk.shibaura-it.ac.jp/SHIBAURA/2011-1/calc2(Th)/lecture5.pdf),[2](http://www.math.kobe-u.ac.jp/HOME/higuchi/h22kogi/100713.pdf),[3](http://www.phys.u-ryukyu.ac.jp/~maeno/sizensuugaku2015/lec26.html)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20151211.png)
 
 ## 謝辞
 
