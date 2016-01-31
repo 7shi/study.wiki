@@ -2,6 +2,10 @@
 
 解析力学で使う変分原理について、数学的に掘り下げて勉強します。
 
+## テキスト
+
+* [変分問題 共立講座21世紀の数学(12)](http://www.kyoritsu-pub.co.jp/bookdetail/9784320015647)
+
 ## 参加方法
 
 [Skype](http://www.skype.com/ja/)をインストールして、次のリンクを開いてください。
@@ -17,10 +21,6 @@
 書き込みにはサービスへの登録が必要ですが、閲覧のみであれば登録は不要です。
 
 * https://idroo.com/board-fsTejzkxCh
-
-## テキスト
-
-* [変分問題 共立講座21世紀の数学(12)](http://www.kyoritsu-pub.co.jp/bookdetail/9784320015647)
 
 ## 開催履歴
 
