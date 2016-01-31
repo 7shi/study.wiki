@@ -1,3 +1,5 @@
+→ [共通事項](Home)
+
 # 新・初級ラテン語リーディング
 
 Skypeを使って、ラテン語の初級テキストを読む会です。
@@ -65,7 +67,3 @@ Skypeを使って、ラテン語の初級テキストを読む会です。
 活動の成果物は以下で公開しています。（途中から）
 
 * https://github.com/7shi/familia_romana_ja/wiki
-
-Skypeを使った勉強会の開催履歴です。
-
-* https://github.com/7shi/study/wiki
