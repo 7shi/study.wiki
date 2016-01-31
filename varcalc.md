@@ -2,7 +2,7 @@
 
 解析力学で使う変分原理について、数学的に掘り下げて勉強します。
 
-# 参加方法
+## 参加方法
 
 [Skype](http://www.skype.com/ja/)をインストールして、次のリンクを開いてください。
 
@@ -18,11 +18,11 @@
 
 * https://idroo.com/board-fsTejzkxCh
 
-# テキスト
+## テキスト
 
 * [変分問題 共立講座21世紀の数学(12)](http://www.kyoritsu-pub.co.jp/bookdetail/9784320015647)
 
-# 開催履歴
+## 開催履歴
 
 隔週で開催しますが、曜日は都合により調整します。
 
@@ -36,11 +36,11 @@
 [2](http://ikeph.connpass.com/event/24156/)|2015.12.23 18:00|4|1.1.2|臨界条件と安定性|[順序交換](http://w3e.kanazawa-it.ac.jp/math/category/bibun/henbibun/henkan-tex.cgi?target=/math/category/bibun/henbibun/biseki_no_junnjokoukan.html)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20151223.png)
 [1](http://ikeph.connpass.com/event/23943/)|2015.12.11 20:00|1<br>i<br>&nbsp;|1<br>&nbsp;<br>&nbsp;|種々の変分問題<br>まえがき<br>刊行にあたって|[1](http://next1.msi.sk.shibaura-it.ac.jp/SHIBAURA/2011-1/calc2(Th)/lecture5.pdf),[2](http://www.math.kobe-u.ac.jp/HOME/higuchi/h22kogi/100713.pdf),[3](http://www.phys.u-ryukyu.ac.jp/~maeno/sizensuugaku2015/lec26.html)|[PNG](https://github.com/7shi/study/blob/master/varcalc/20151211.png)
 
-# 謝辞
+## 謝辞
 
 [Skype数学勉強会](http://www52.atwiki.jp/sms20120113/)さんの手法を参考にさせていただきました。
 
-# その他
+## その他
 
 量子力学や相対論の勉強会も開催しています。
 
