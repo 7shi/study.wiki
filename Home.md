@@ -23,7 +23,7 @@ https://realtimeboard.com/|必要|3人
 * 2015.10.08(木) 20:00, [PNG](https://github.com/7shi/study/blob/master/qinfo/20151008.png), [ホワイトボード](https://whiteboardfox.com/44757-3045-8894)
 * 2015.10.06(火) 20:00, [PNG](https://github.com/7shi/study/blob/master/qinfo/20151006.png), [ホワイトボード](https://whiteboardfox.com/44597-9807-2465)
 
-【完了】初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k), [ハングアウト](https://hangouts.google.com/call/lbovqosh7hrb43wuevgyyd53yqa))
+【完了】初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k))
 
 * [2015.11.13(金) 19:30](http://ikeph.connpass.com/event/21934/), [PNG](https://github.com/7shi/study/blob/master/amech/20151113.png), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341)
 * [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [PNG](https://github.com/7shi/study/blob/master/amech/20151022.png)
@@ -31,7 +31,7 @@ https://realtimeboard.com/|必要|3人
 
 ## [マルコフ連鎖モンテカルロ法とその周辺 読書会](http://readmcmc.connpass.com/)
 
-マルコフ連鎖モンテカルロ法とその周辺 読書会 ([Skype](https://join.skype.com/yPXtM0JTwUUb), [ハングアウト](https://hangouts.google.com/call/4gt2nda6xj5jj7w26v6q4ragnma))
+マルコフ連鎖モンテカルロ法とその周辺 読書会 ([Skype](https://join.skype.com/yPXtM0JTwUUb))
 
 * [2016.02.09(火) 23:00](http://readmcmc.connpass.com/event/26155/)
 * [2016.01.26(火) 23:00](http://readmcmc.connpass.com/event/25766/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160126.png)
@@ -43,7 +43,7 @@ https://realtimeboard.com/|必要|3人
 
 ## [初級ラテン語勉強会](http://connpass.com/series/372/)
 
-初級ラテン語勉強会 ([Skype](https://join.skype.com/A37yyy2), [ハングアウト](https://hangouts.google.com/call/emeu3vpe5t4kabi3i4ylm56jhma))
+初級ラテン語勉強会 ([Skype](https://join.skype.com/A37yyy2))
 
 * [2016.02.08(月) 21:30](http://connpass.com/event/26152/)
 * [2016.01.11(月) 21:30](http://connpass.com/event/24256/)
@@ -55,7 +55,7 @@ https://realtimeboard.com/|必要|3人
 * [2015.10.05(月) 21:00](http://connpass.com/event/20845/), [PNG](https://github.com/7shi/study/blob/master/latin/20151005.png), [ホワイトボード](https://whiteboardfox.com/44235-2447-9766)
 * [2015.09.26(土) 22:00](http://connpass.com/event/20487/), [PNG](https://github.com/7shi/study/blob/master/latin/20150927.png), [ホワイトボード](https://whiteboardfox.com/43630-2983-0657)
 
-新・初級ラテン語リーディング ([Skype](https://join.skype.com/A37yyy2), [ハングアウト](https://hangouts.google.com/call/emeu3vpe5t4kabi3i4ylm56jhma))
+新・初級ラテン語リーディング ([Skype](https://join.skype.com/A37yyy2))
 
 * [2016.02.15(月) 21:30](http://connpass.com/event/26153/)
 * [2016.01.18(月) 21:30](http://connpass.com/event/24444/)
@@ -67,7 +67,7 @@ https://realtimeboard.com/|必要|3人
 
 ## [IKE 数学勉強会](http://ikemath.connpass.com/)
 
-【打切】オンラインで学ぶ微分方程式入門 ([Skype](https://join.skype.com/wOUrCx6gY9oG), [ハングアウト](https://hangouts.google.com/call/jes6bwljqdeyb2mihtyi563co4a))
+【打切】オンラインで学ぶ微分方程式入門 ([Skype](https://join.skype.com/wOUrCx6gY9oG))
 
 * ~~[2015.12.10(木) 21:00](http://ikemath.connpass.com/event/23509/)~~【中止】
 * [2015.11.26(木) 21:00](http://ikemath.connpass.com/event/22838/), [PNG](https://github.com/7shi/study/blob/master/diff/20151126.png)
