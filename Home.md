@@ -8,7 +8,7 @@
 
 #### ホワイトボード
 
-ホワイトボードのサービスは状況に応じて使い分けます。
+ホワイトボードのサービスは状況に応じて使い分けます。（[参考](http://listoffreeware.com/list-of-best-free-online-whiteboard-real-time-collaboration/)）
 
 URL|参加登録|人数制限
 ----|----|----
