@@ -36,10 +36,6 @@
 1'|2015.11.03|21:00|[PNG](https://github.com/7shi/study/blob/master/fields/20151103.png)|8|1|3|固有時間
 1|2015.10.20|21:00|[PNG](https://github.com/7shi/study/blob/master/fields/20151020.png) ([1](https://whiteboardfox.com/45570-4493-7877))|1|1|1|相互作用の伝播速度
 
-## 謝辞
-
-[Skype数学勉強会](http://www52.atwiki.jp/sms20120113/)さんの手法を参考にさせていただきました。
-
 ## その他
 
 勉強会のGoogleグループがあります。
