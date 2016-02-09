@@ -27,7 +27,8 @@
 
 回  |日|時|ボード|P.  |章  |タイトル
 ----|----|----|----|---:|----|--------
-12''|2016.02.09|21:00||244|11.2.4|電磁波のエネルギーがhνであること
+13|2016.02.16|21:00||247|12|3次元のシュレーディンガー方程式
+12''|2016.02.09|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160209.png)|244|11.2.4|電磁波のエネルギーがhνであること
 [12'](http://ikeph.connpass.com/event/25397/)|2016.01.26|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160126.png)([1](https://whiteboardfox.com/51650-5077-8176))|240|11.2.2|演算子による解法 (3行目)
 [12](http://ikeph.connpass.com/event/24583/)|2016.01.12|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160112.png)|233|11.2.2|演算子による解法 (式11.40)
 [11'](http://ikeph.connpass.com/event/24385/)|2015.12.22|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151222.png)|226|11.1.2|基底状態の解【補足】
