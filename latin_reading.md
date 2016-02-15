@@ -25,6 +25,7 @@ Skypeを使って、ラテン語の初級テキストを読む会です。
 
 回|日|時|P.|行|章  |タイトル（リンクは翻訳）
 ----|----|----|---:|---:|---:|----
+30|2016.02.29|21:30|139|111|18|[LITTERAE LATINAE](https://github.com/7shi/familia_romana_ja/wiki/18)
 [29](http://connpass.com/event/26153/)|2016.02.15|21:30|136|37|18|[LITTERAE LATINAE](https://github.com/7shi/familia_romana_ja/wiki/18)
 [28](http://connpass.com/event/25323/)|2016.01.24|15:30|130|114|17|[NVMERI DIFFICILES](https://github.com/7shi/familia_romana_ja/wiki/17)
 [27](http://connpass.com/event/24444/)|2016.01.18|21:30|127|42|17|[NVMERI DIFFICILES](https://github.com/7shi/familia_romana_ja/wiki/17)
