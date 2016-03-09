@@ -41,7 +41,7 @@ https://idroo.com/|書込に必要、閲覧のみ不要|無制限
 
 マルコフ連鎖モンテカルロ法とその周辺 読書会 ([Skype](https://join.skype.com/yPXtM0JTwUUb))
 
-* [2016.03.08(火) 23:00](http://readmcmc.connpass.com/event/28026/)
+* [2016.03.08(火) 23:00](http://readmcmc.connpass.com/event/28026/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160308.png)
 * [2016.03.01(火) 23:00](http://readmcmc.connpass.com/event/27649/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160301.png)
 * [2016.02.23(火) 23:00](http://readmcmc.connpass.com/event/27259/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160223.png)
 * [2016.02.16(火) 23:00](http://readmcmc.connpass.com/event/26952/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160217.png)
