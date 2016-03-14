@@ -37,6 +37,10 @@ https://idroo.com/|書込に必要、閲覧のみ不要|無制限
 * [初級ラテン語勉強会](latin_start)
 * [新・初級ラテン語リーディング](latin_reading)
 
+## [基礎からのベイズ統計学 Skype読書会](http://bayes-hmc.connpass.com/)
+
+* [2016.03.22(火) 23:00](http://bayes-hmc.connpass.com/event/28711/)
+
 ## [マルコフ連鎖モンテカルロ法とその周辺 読書会](http://readmcmc.connpass.com/)
 
 マルコフ連鎖モンテカルロ法とその周辺 読書会 ([Skype](https://join.skype.com/yPXtM0JTwUUb))
