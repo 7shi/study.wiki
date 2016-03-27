@@ -28,7 +28,7 @@
 回  |日|時|ボード|P.  |章  |タイトル
 ----|----|----|----|---:|----|--------
 14'|2016.03.29|21:00||276|12.4.2|m<l の状態を求めていく
-14|2016.03.22|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160322.png)|274|12.3.3|上昇下降演算子によるノルムの変化 (式12.84の次)
+14|2016.03.22|21:00|[PDF](https://github.com/7shi/study/blob/master/quantum/20160322.pdf)|274|12.3.3|上昇下降演算子によるノルムの変化 (式12.84の次)
 13''|2016.03.08|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160308.png)|266|12.2.2|角運動量の絶対値の自乗 (式12.60の次)
 13'|2016.03.01|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160301.png)|259|12.1.2|3次元極座標におけるラプラシアン【補足】(式12.43の前)
 13|2016.02.16|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160216.png)|247|12|3次元のシュレーディンガー方程式
