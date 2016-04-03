@@ -31,7 +31,7 @@
 回|日|時|ボード|P.  |章  |タイトル|資料
 ----|----|----|----|---:|----|----|----
 8|2016.04.24|13:00||15|1.2.2|式 1.2.27の前|
-7'|2016.04.03|13:00||13|1.2.1|式 1.2.20|
+7'|2016.04.03|13:00|[PNG](https://github.com/7shi/study/blob/master/varcalc/20160403.png)|13|1.2.1|式 1.2.20|
 7|2016.03.20|13:00||||【中止】|
 6|2016.03.06|13:00|[PNG](https://github.com/7shi/study/blob/master/varcalc/20160306.png)|13|1.2.1|式 1.2.20|[note](https://github.com/7shi/study/blob/master/varcalc/20160306-note.jpg)
 5|2016.02.14|13:00|[PNG](https://github.com/7shi/study/blob/master/varcalc/20160214.png)|12|1.2.1|式 1.2.12|[1](https://en.wikipedia.org/wiki/Implicit_function_theorem),[2](http://psuke.hungry.jp/math/mathintoro10.html)
