@@ -39,6 +39,9 @@ https://idroo.com/|書込に必要、閲覧のみ不要|無制限
 
 ## [基礎からのベイズ統計学 Skype読書会](http://bayes-hmc.connpass.com/)
 
+* [2016.04.12(火) 23:00](http://bayes-hmc.connpass.com/event/29866/)
+* [2016.04.05(火) 23:00](http://bayes-hmc.connpass.com/event/29476/), [PNG](https://github.com/7shi/study/blob/master/bayes-hmc/20160405.png)
+* [2016.03.29(火) 23:00](http://bayes-hmc.connpass.com/event/29108/)
 * [2016.03.22(火) 23:00](http://bayes-hmc.connpass.com/event/28711/)
 
 ## [マルコフ連鎖モンテカルロ法とその周辺 読書会](http://readmcmc.connpass.com/)
