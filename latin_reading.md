@@ -25,7 +25,8 @@ Skypeを使って、ラテン語の初級テキストを読む会です。
 
 回|日|時|P.|行|章  |タイトル（リンクは翻訳）
 ----|----|----|---:|---:|---:|----
-35|2016.04.29|09:00|156|54|20|[PARENTES](https://github.com/7shi/familia_romana_ja/wiki/20)
+35'|2016.05.15|21:00|156|54|20|[PARENTES](https://github.com/7shi/familia_romana_ja/wiki/20)
+35|2016.04.29|09:00||||【延期】
 34|2016.04.24|21:00|154|1|20|[PARENTES](https://github.com/7shi/familia_romana_ja/wiki/20)
 33|2016.04.11|21:30|149|97|19|[MARITVS ET VXOR](https://github.com/7shi/familia_romana_ja/wiki/19)
 32|2016.03.28|21:30|146|38|19|[MARITVS ET VXOR](https://github.com/7shi/familia_romana_ja/wiki/19)
