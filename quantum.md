@@ -28,8 +28,8 @@
 回  |日|時|ボード|P.  |章  |タイトル
 ----|----|----|----|---:|----|--------
 16|2016.05.24|21:00||298|13.2.2|動径方向の微分方程式 (練習問題の次)
-15''|2016.05.09|21:30||290|13|水素原子
-15'|2016.04.26|21:00||288|12.6|章末演習問題
+15''|2016.05.09|21:30|[PNG](https://github.com/7shi/study/blob/master/quantum/20160509.png)|290|13|水素原子
+15'|2016.04.26|21:00|[PDF](https://github.com/7shi/study/blob/master/quantum/20160426.pdf)|288|12.6|章末演習問題
 15|2016.04.12|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160412.png)|283|12.5.1|球面調和関数
 14'|2016.03.29|21:00|[PDF](https://github.com/7shi/study/blob/master/quantum/20160329.pdf)|276|12.4.2|m<l の状態を求めていく
 14|2016.03.22|21:00|[PDF](https://github.com/7shi/study/blob/master/quantum/20160322.pdf)|274|12.3.3|上昇下降演算子によるノルムの変化 (式12.84の次)
