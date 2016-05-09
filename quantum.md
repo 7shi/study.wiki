@@ -37,17 +37,17 @@
 13'|2016.03.01|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160301.png)|259|12.1.2|3次元極座標におけるラプラシアン【補足】(式12.43の前)
 13|2016.02.16|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160216.png)|247|12|3次元のシュレーディンガー方程式
 12''|2016.02.09|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160209.png)|244|11.2.4|電磁波のエネルギーがhνであること
-[12'](http://ikeph.connpass.com/event/25397/)|2016.01.26|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160126.png)([1](https://whiteboardfox.com/51650-5077-8176))|240|11.2.2|演算子による解法 (3行目)
+[12'](http://ikeph.connpass.com/event/25397/)|2016.01.26|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160126.png)|240|11.2.2|演算子による解法 (3行目)
 [12](http://ikeph.connpass.com/event/24583/)|2016.01.12|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20160112.png)|233|11.2.2|演算子による解法 (式11.40)
 [11'](http://ikeph.connpass.com/event/24385/)|2015.12.22|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151222.png)|226|11.1.2|基底状態の解【補足】
 [11](http://ikeph.connpass.com/event/23785/)|2015.12.17|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151217.png)|221<br>220|11<br>10.7|1次元調和振動子<br>章末演習問題
 [10](http://ikeph.connpass.com/event/22730/)|2015.11.24|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151124.png)|216|10.6|1次元周期ポテンシ内を通過していく波動関数（途中）
 [9''](http://ikeph.connpass.com/event/22107/)|2015.11.10|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151110.png)|212|10.5|デルタ関数ポテンシャルを通過する波動関数
-[9'](http://ikeph.connpass.com/event/21559/)|2015.10.27|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151027.png)([1](https://whiteboardfox.com/45259-3873-5590))|205|10.3|井戸型ポテンシャル：束縛されていない状態
-[9](http://ikeph.connpass.com/event/20893/)|2015.10.13|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151013.png)([1](https://whiteboardfox.com/43401-9127-8079))|197<br>196|10<br>9.4|1次元の束縛状態と散乱<br>演習問題 9-6
-[8'](http://ikeph.connpass.com/event/20276/)|2015.10.01|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151001.png)([1](https://whiteboardfox.com/44283-4468-4971))|194|9.3.1|問い9-7
-[8](http://ikeph.connpass.com/event/20062/)|2015.09.15|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png)([1](https://whiteboardfox.com/43001-6797-4482))|187|9.3|波動関数の浸み出し
-7'|2015.09.09|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png)([1](https://whiteboardfox.com/42963-1842-9474))|180|9.2|有限の高さのポテンシャル障壁にぶつかる波
+[9'](http://ikeph.connpass.com/event/21559/)|2015.10.27|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151027.png)|205|10.3|井戸型ポテンシャル：束縛されていない状態
+[9](http://ikeph.connpass.com/event/20893/)|2015.10.13|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151013.png)|197<br>196|10<br>9.4|1次元の束縛状態と散乱<br>演習問題 9-6
+[8'](http://ikeph.connpass.com/event/20276/)|2015.10.01|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20151001.png)|194|9.3.1|問い9-7
+[8](http://ikeph.connpass.com/event/20062/)|2015.09.15|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20150915.png)|187|9.3|波動関数の浸み出し
+7'|2015.09.09|21:00|[PNG](https://github.com/7shi/study/blob/master/quantum/20150909.png)|180|9.2|有限の高さのポテンシャル障壁にぶつかる波
 [7](http://ikeph.connpass.com/event/19270/)|2015.09.01|20:00||173|8.3|章末演習問題
 [6'](http://ikeph.connpass.com/event/17770/)|2015.08.17|20:00||163<br>162|8<br>7.7|分散と不確定性関係<br>章末演習問題
 [6](http://ikeph.connpass.com/event/17769/)|2015.08.07|20:00||144|7.3|直交関数系
