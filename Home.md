@@ -15,38 +15,19 @@ URL|参加登録|人数制限
 https://whiteboardfox.com/|不要|10人
 https://idroo.com/|書込に必要、閲覧のみ不要|無制限
 
-## [江戸川物理学勉強会](http://ikeph.connpass.com/)
+# 現行
 
 * [量子力学 下読み会](quantum)
-* [場の古典論 下読み会](fields)
-* [変分問題 読書会](varcalc)
-
-番外編（量子情報）
-
-* 2015.10.08(木) 20:00, [PNG](https://github.com/7shi/study/blob/master/qinfo/20151008.png), [ホワイトボード](https://whiteboardfox.com/44757-3045-8894)
-* 2015.10.06(火) 20:00, [PNG](https://github.com/7shi/study/blob/master/qinfo/20151006.png), [ホワイトボード](https://whiteboardfox.com/44597-9807-2465)
-
-【完了】初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k))
-
-* [2015.11.13(金) 19:30](http://ikeph.connpass.com/event/21934/), [PNG](https://github.com/7shi/study/blob/master/amech/20151113.png), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341)
-* [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [PNG](https://github.com/7shi/study/blob/master/amech/20151022.png)
-* [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [PNG](https://github.com/7shi/study/blob/master/amech/20150924.png), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133)
-
-## [初級ラテン語勉強会](http://connpass.com/series/372/)
-
 * [初級ラテン語勉強会](latin_start)
 * [新・初級ラテン語リーディング](latin_reading)
+* [変分問題 読書会](varcalc)
+* [基礎からのベイズ統計学 Skype読書会](bayes_hmc)
 
-## [基礎からのベイズ統計学 Skype読書会](http://bayes-hmc.connpass.com/)
+# 休止中
 
-* [2016.04.12(火) 23:00](http://bayes-hmc.connpass.com/event/29866/)
-* [2016.04.05(火) 23:00](http://bayes-hmc.connpass.com/event/29476/), [PNG](https://github.com/7shi/study/blob/master/bayes-hmc/20160405.png)
-* [2016.03.29(火) 23:00](http://bayes-hmc.connpass.com/event/29108/)
-* [2016.03.22(火) 23:00](http://bayes-hmc.connpass.com/event/28711/)
+* [場の古典論 下読み会](fields)
 
 ## [マルコフ連鎖モンテカルロ法とその周辺 読書会](http://readmcmc.connpass.com/)
-
-マルコフ連鎖モンテカルロ法とその周辺 読書会 ([Skype](https://join.skype.com/yPXtM0JTwUUb))
 
 * [2016.03.15(火) 23:00](http://readmcmc.connpass.com/event/28472/)
 * [2016.03.08(火) 23:00](http://readmcmc.connpass.com/event/28026/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160308.png)
@@ -60,6 +41,26 @@ https://idroo.com/|書込に必要、閲覧のみ不要|無制限
 * [2015.12.22(火) 23:00](http://readmcmc.connpass.com/event/24037/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151222.png)
 * [2015.12.08(火) 23:00](http://readmcmc.connpass.com/event/23719/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151208.png)
 * [2015.12.01(火) 23:00](http://readmcmc.connpass.com/event/23328/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151201.png)
+
+# 終了
+
+番外編（量子情報）
+
+* 2015.10.08(木) 20:00, [PNG](https://github.com/7shi/study/blob/master/qinfo/20151008.png), [ホワイトボード](https://whiteboardfox.com/44757-3045-8894)
+* 2015.10.06(火) 20:00, [PNG](https://github.com/7shi/study/blob/master/qinfo/20151006.png), [ホワイトボード](https://whiteboardfox.com/44597-9807-2465)
+
+【完了】初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k))
+
+* [2015.11.13(金) 19:30](http://ikeph.connpass.com/event/21934/), [PNG](https://github.com/7shi/study/blob/master/amech/20151113.png), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341)
+* [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [PNG](https://github.com/7shi/study/blob/master/amech/20151022.png)
+* [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [PNG](https://github.com/7shi/study/blob/master/amech/20150924.png), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133)
+
+## [基礎からのベイズ統計学 Skype読書会](http://bayes-hmc.connpass.com/)
+
+* [2016.04.12(火) 23:00](http://bayes-hmc.connpass.com/event/29866/)
+* [2016.04.05(火) 23:00](http://bayes-hmc.connpass.com/event/29476/), [PNG](https://github.com/7shi/study/blob/master/bayes-hmc/20160405.png)
+* [2016.03.29(火) 23:00](http://bayes-hmc.connpass.com/event/29108/)
+* [2016.03.22(火) 23:00](http://bayes-hmc.connpass.com/event/28711/)
 
 ## [IKE 数学勉強会](http://ikemath.connpass.com/)
 
