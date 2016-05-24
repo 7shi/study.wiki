@@ -21,20 +21,20 @@ Skypeを使って、ベイズ統計学の本を読む会です。
 
 ## 開催履歴
 
-毎週火曜日に開催します。
+毎週火曜日23:00に開催します。
 
-回  |日  |ページ|章  |タイトル|ボード
+回|日|時|ページ|章|タイトル|ボード
 ---:|----|-----:|----|--------|--------------
-10|2016.05.31|94|4.7|ランダムウォークMH法|
-[9](http://bayes-hmc.connpass.com/event/32221/)|2016.05.24|85|4.5|メトロポリス・へイスティングス法|
-[8](http://bayes-hmc.connpass.com/event/31775/)|2016.05.17|75|4|メトロポリス・ヘイステイングス法|
-[7](http://bayes-hmc.connpass.com/event/31116/)|2016.05.10|64|3.5|母数の定義域が無限大を含む事前分布|
-[6](http://bayes-hmc.connpass.com/event/30684/)|2016.04.26|55|3.3|無情報的事前分布|
-[5](http://bayes-hmc.connpass.com/event/30325/)|2016.04.19|46|3|ベイズ推定|
-[4](http://bayes-hmc.connpass.com/event/29866/)|2016.04.12|35|2.3.2|正規分布|
-[3](http://bayes-hmc.connpass.com/event/29476/)|2016.04.05|25|2|確率変数と確率分布|[PNG](https://github.com/7shi/study/blob/master/bayes-hmc/20160405.png)
-[2](http://bayes-hmc.connpass.com/event/29108/)|2016.03.29|10|1.3.2|逆確率|
-[1](http://bayes-hmc.connpass.com/event/28711/)|2016.03.22|i||まえがき|
+10|2016.05.31z|23:00|94|4.7|ランダムウォークMH法|
+[9](http://bayes-hmc.connpass.com/event/32221/)|2016.05.24|23:00|85|4.5|メトロポリス・へイスティングス法|
+[8](http://bayes-hmc.connpass.com/event/31775/)|2016.05.17|23:00|75|4|メトロポリス・ヘイステイングス法|
+[7](http://bayes-hmc.connpass.com/event/31116/)|2016.05.10|23:00|64|3.5|母数の定義域が無限大を含む事前分布|
+[6](http://bayes-hmc.connpass.com/event/30684/)|2016.04.26|23:00|55|3.3|無情報的事前分布|
+[5](http://bayes-hmc.connpass.com/event/30325/)|2016.04.19|23:00|46|3|ベイズ推定|
+[4](http://bayes-hmc.connpass.com/event/29866/)|2016.04.12|23:00|35|2.3.2|正規分布|
+[3](http://bayes-hmc.connpass.com/event/29476/)|2016.04.05|23:00|25|2|確率変数と確率分布|[PNG](https://github.com/7shi/study/blob/master/bayes-hmc/20160405.png)
+[2](http://bayes-hmc.connpass.com/event/29108/)|2016.03.29|23:00|10|1.3.2|逆確率|
+[1](http://bayes-hmc.connpass.com/event/28711/)|2016.03.22|23:00|i||まえがき|
 
 # その他
 
