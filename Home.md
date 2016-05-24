@@ -55,13 +55,6 @@ https://idroo.com/|書込に必要、閲覧のみ不要|無制限
 * [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [PNG](https://github.com/7shi/study/blob/master/amech/20151022.png)
 * [2015.09.24(木) 20:00](http://ikeph.connpass.com/event/20163/), [PNG](https://github.com/7shi/study/blob/master/amech/20150924.png), [ホワイトボード](https://whiteboardfox.com/43242-5018-5133)
 
-## [基礎からのベイズ統計学 Skype読書会](http://bayes-hmc.connpass.com/)
-
-* [2016.04.12(火) 23:00](http://bayes-hmc.connpass.com/event/29866/)
-* [2016.04.05(火) 23:00](http://bayes-hmc.connpass.com/event/29476/), [PNG](https://github.com/7shi/study/blob/master/bayes-hmc/20160405.png)
-* [2016.03.29(火) 23:00](http://bayes-hmc.connpass.com/event/29108/)
-* [2016.03.22(火) 23:00](http://bayes-hmc.connpass.com/event/28711/)
-
 ## [IKE 数学勉強会](http://ikemath.connpass.com/)
 
 【打切】オンラインで学ぶ微分方程式入門 ([Skype](https://join.skype.com/wOUrCx6gY9oG))
