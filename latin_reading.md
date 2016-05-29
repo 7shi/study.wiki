@@ -19,10 +19,6 @@ Skypeを使って、ラテン語の初級テキストを読む会です。
 当日のトラブルを避けるため、事前に一度接続をテストしておいてください。  
 上記グループには常時接続できますが、時間帯によっては誰もいないかもしれません。
 
-Google スプレッドシート上で翻訳しながら進めます。
-
-* https://docs.google.com/spreadsheets/d/1ih0Zb92ar6thgNxar7lK5-tZnLgsluu4sVaIL6KCIB4/edit?usp=sharing
-
 ## 開催履歴
 
 オンラインの勉強会は隔週月曜日、オフラインの勉強会は隔月の予定です。
