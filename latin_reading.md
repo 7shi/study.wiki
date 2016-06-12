@@ -25,6 +25,7 @@ Skypeを使って、ラテン語の初級テキストを読む会です。
 
 回|日|時|P.|行|章  |タイトル（リンクは翻訳）
 ----|----|----|---:|---:|---:|----
+38|2016.06.26|21:00|164|27|21|[PUGNA DISCIPULORUM](https://github.com/7shi/familia_romana_ja/wiki/21)
 37|2016.06.12|21:00|159|146|20|[PARENTES](https://github.com/7shi/familia_romana_ja/wiki/20)
 36|2016.05.29|21:00|158|111|20|[PARENTES](https://github.com/7shi/familia_romana_ja/wiki/20)
 35'|2016.05.15|21:00|156|54|20|[PARENTES](https://github.com/7shi/familia_romana_ja/wiki/20)
