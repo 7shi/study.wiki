@@ -17,7 +17,6 @@ https://idroo.com/|書込に必要、閲覧のみ不要|無制限
 
 # 現行
 
-* [量子力学 下読み会](quantum)
 * [初級ラテン語勉強会](latin_start)
 * [新・初級ラテン語リーディング](latin_reading)
 * [変分問題 読書会](varcalc)
@@ -43,6 +42,8 @@ https://idroo.com/|書込に必要、閲覧のみ不要|無制限
 * [2015.12.01(火) 23:00](http://readmcmc.connpass.com/event/23328/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151201.png)
 
 # 終了
+
+* [量子力学 下読み会](quantum)
 
 番外編（量子情報）
 
