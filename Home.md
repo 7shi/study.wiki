@@ -50,7 +50,7 @@ https://idroo.com/|書込に必要、閲覧のみ不要|無制限
 * 2015.10.08(木) 20:00, [PNG](https://github.com/7shi/study/blob/master/qinfo/20151008.png), [ホワイトボード](https://whiteboardfox.com/44757-3045-8894)
 * 2015.10.06(火) 20:00, [PNG](https://github.com/7shi/study/blob/master/qinfo/20151006.png), [ホワイトボード](https://whiteboardfox.com/44597-9807-2465)
 
-【完了】初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k))
+初心者による解析力学勉強会 ([Skype](https://join.skype.com/yJg2q0k))
 
 * [2015.11.13(金) 19:30](http://ikeph.connpass.com/event/21934/), [PNG](https://github.com/7shi/study/blob/master/amech/20151113.png), [ホワイトボード](https://whiteboardfox.com/43881-6407-1341)
 * [2015.10.22(木) 20:00](http://ikeph.connpass.com/event/21189/), [PNG](https://github.com/7shi/study/blob/master/amech/20151022.png)
