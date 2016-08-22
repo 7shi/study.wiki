@@ -12,18 +12,17 @@
 
 URL|参加登録|人数制限
 ----|----|----
-https://whiteboardfox.com/|不要|10人
 https://idroo.com/|書込に必要、閲覧のみ不要|無制限
+https://whiteboardfox.com/|不要|10人
 
 # 現行
 
 * [初級ラテン語勉強会](latin_start)
 * [新・初級ラテン語リーディング](latin_reading)
-* [変分問題 読書会](varcalc)
-* [基礎からのベイズ統計学 Skype読書会](bayes_hmc)
 
 # 休止中
 
+* [変分問題 読書会](varcalc)
 * [場の古典論 下読み会](fields)
 
 ## [マルコフ連鎖モンテカルロ法とその周辺 読書会](http://readmcmc.connpass.com/)
@@ -43,6 +42,7 @@ https://idroo.com/|書込に必要、閲覧のみ不要|無制限
 
 # 終了
 
+* [基礎からのベイズ統計学 Skype読書会](bayes_hmc)
 * [量子力学 下読み会](quantum)
 
 番外編（量子情報）
