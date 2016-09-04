@@ -24,21 +24,7 @@ https://whiteboardfox.com/|不要|10人
 
 * [変分問題 読書会](varcalc)
 * [場の古典論 下読み会](fields)
-
-## [マルコフ連鎖モンテカルロ法とその周辺 読書会](http://readmcmc.connpass.com/)
-
-* [2016.03.15(火) 23:00](http://readmcmc.connpass.com/event/28472/)
-* [2016.03.08(火) 23:00](http://readmcmc.connpass.com/event/28026/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160308.png)
-* [2016.03.01(火) 23:00](http://readmcmc.connpass.com/event/27649/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160301.png)
-* [2016.02.23(火) 23:00](http://readmcmc.connpass.com/event/27259/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160223.png)
-* [2016.02.16(火) 23:00](http://readmcmc.connpass.com/event/26952/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160217.png)
-* [2016.02.09(火) 23:00](http://readmcmc.connpass.com/event/26155/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160209.png)
-* [2016.01.26(火) 23:00](http://readmcmc.connpass.com/event/25766/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160126.png)
-* [2016.01.19(火) 23:00](http://readmcmc.connpass.com/event/25398/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160119.png)
-* [2016.01.12(火) 23:00](http://readmcmc.connpass.com/event/24586/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20160112.png)
-* [2015.12.22(火) 23:00](http://readmcmc.connpass.com/event/24037/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151222.png)
-* [2015.12.08(火) 23:00](http://readmcmc.connpass.com/event/23719/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151208.png)
-* [2015.12.01(火) 23:00](http://readmcmc.connpass.com/event/23328/), [PNG](https://github.com/7shi/study/blob/master/mcmc/20151201.png)
+* [マルコフ連鎖モンテカルロ法とその周辺 読書会](http://readmcmc.connpass.com/)
 
 # 終了
 
