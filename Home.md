@@ -17,7 +17,7 @@ https://whiteboardfox.com/|不要|10人
 
 # 現行
 
-* [初級ラテン語勉強会](latin_start)
+* [トポロジー・圏論・微分幾何 勉強会](http://topocat.connpass.com/)
 * [新・初級ラテン語リーディング](latin_reading)
 
 # 休止中
@@ -42,6 +42,7 @@ https://whiteboardfox.com/|不要|10人
 
 # 終了
 
+* [初級ラテン語勉強会](latin_start)
 * [基礎からのベイズ統計学 Skype読書会](bayes_hmc)
 * [量子力学 下読み会](quantum)
 
