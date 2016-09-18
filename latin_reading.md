@@ -25,6 +25,7 @@ Skypeを使って、ラテン語の初級テキストを読む会です。
 
 回|日|時|P.|行|章  |タイトル（リンクは翻訳）
 ----|----|----|---:|---:|---:|----
+44|2016.09.25|21:00|176|99|22|[CAVE CANEM](https://github.com/7shi/familia_romana_ja/wiki/22)
 43|2016.09.18|21:00|175|70|22|[CAVE CANEM](https://github.com/7shi/familia_romana_ja/wiki/22)
 42|2016.09.11|21:00|174|47|22|[CAVE CANEM](https://github.com/7shi/familia_romana_ja/wiki/22)
 41|2016.08.28|21:00|172|13|22|[CAVE CANEM](https://github.com/7shi/familia_romana_ja/wiki/22)
