@@ -25,6 +25,7 @@ Skypeを使って、ラテン語の初級テキストを読む会です。
 
 回|日|時|P.|行|章  |タイトル（リンクは翻訳）
 ----|----|----|---:|---:|---:|----
+49|2016.11.13|21:00|185|153|23|[EPISTVLA MAGISTRI](https://github.com/7shi/familia_romana_ja/wiki/23)
 48|2016.10.30|21:00|183|117|23|[EPISTVLA MAGISTRI](https://github.com/7shi/familia_romana_ja/wiki/23)
 47|2016.10.23|21:00|182|89|23|[EPISTVLA MAGISTRI](https://github.com/7shi/familia_romana_ja/wiki/23)
 46|2016.10.16|21:00|181|55|23|[EPISTVLA MAGISTRI](https://github.com/7shi/familia_romana_ja/wiki/23)
