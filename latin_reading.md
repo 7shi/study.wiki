@@ -25,6 +25,7 @@ Skypeを使って、ラテン語の初級テキストを読む会です。
 
 回|日|時|P.|行|章  |タイトル（リンクは翻訳）
 ----|----|----|---:|---:|---:|----
+52|2016.12.11|21:00|196|20|25|THESEVS ET MINOTAVRVS
 51|2016.11.27|21:00|190|81|24|PVER AEGROTVS
 50|2016.11.20|21:00|188|26|24|[PVER AEGROTVS](https://github.com/7shi/familia_romana_ja/wiki/24)
 49|2016.11.13|21:00|185|153|23|[EPISTVLA MAGISTRI](https://github.com/7shi/familia_romana_ja/wiki/23)
