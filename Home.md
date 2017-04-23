@@ -21,6 +21,7 @@ https://whiteboardfox.com/|不要|10人
 
 # 現行
 
+* [古英語勉強会](old_english)
 * [トポロジー・圏論・微分幾何 勉強会](http://topocat.connpass.com/)
 
 # 休止中
