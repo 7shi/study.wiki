@@ -21,12 +21,13 @@ https://whiteboardfox.com/|不要|10人
 
 # 現行
 
-* [ラテン語からスペイン語へ](la2es)
-* [古英語勉強会](old_english)
+* [比較言語学勉強会](https://github.com/7shi/study/wiki/comp_ling)
 * [トポロジー・圏論・微分幾何 勉強会](http://topocat.connpass.com/)
 
 # 休止中
 
+* [ラテン語からスペイン語へ](la2es)
+* [古英語勉強会](old_english)
 * [新・初級ラテン語リーディング](latin_reading)
 * [変分問題 読書会](varcalc)
 * [場の古典論 下読み会](fields)
