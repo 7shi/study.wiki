@@ -21,7 +21,7 @@ https://whiteboardfox.com/|不要|10人
 
 # 現行
 
-* [比較言語学勉強会](https://github.com/7shi/study/wiki/comp_ling)
+* [比較言語学勉強会](comp_ling)
 * [トポロジー・圏論・微分幾何 勉強会](http://topocat.connpass.com/)
 
 # 休止中
