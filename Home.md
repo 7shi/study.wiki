@@ -21,11 +21,11 @@ https://whiteboardfox.com/|不要|10人
 
 # 現行
 
-* [比較言語学勉強会](comp_ling)
 * [トポロジー・圏論・微分幾何 勉強会](http://topocat.connpass.com/)
 
 # 休止中
 
+* [比較言語学勉強会](comp_ling)
 * [ラテン語からスペイン語へ](la2es)
 * [古英語勉強会](old_english)
 * [新・初級ラテン語リーディング](latin_reading)
