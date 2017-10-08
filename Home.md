@@ -21,11 +21,11 @@ https://whiteboardfox.com/|不要|10人
 
 # 現行
 
+* [古英語勉強会](old_english)
 * [比較言語学勉強会](comp_ling)
 
 # 休止中
 
-* [古英語勉強会](old_english)
 * [新・初級ラテン語リーディング](latin_reading)
 * [変分問題 読書会](varcalc)
 * [場の古典論 下読み会](fields)
