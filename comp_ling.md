@@ -23,7 +23,7 @@ Skypeを使って、比較言語学のテキストを読む会です。
 
 回|日|時|P.|章|備考
 ----|----|----|---:|----|----
-[古2](https://lingua.connpass.com/event/74484/)|2018.01.14|13:00|||
+[古2](https://lingua.connpass.com/event/74484/)|2018.01.14|15:30|||
 [古1再](https://lingua.connpass.com/event/73283/)|2017.12.10|15:30|103|7|古典語：ラテン語、ギリシア語、サンスクリット語
 [古1](https://lingua.connpass.com/event/71014/)|2017.11.26|15:30|||【延期】
 [ロ](https://lingua.connpass.com/event/67866/)|2017.10.08|20:00|57|5|ラテン語から現代ロマンス語へ
