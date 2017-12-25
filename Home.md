@@ -28,11 +28,11 @@ https://whiteboardfox.com/|不要|10人
 
 * [新・初級ラテン語リーディング](latin_reading)
 * [変分問題 読書会](varcalc)
-* [場の古典論 下読み会](fields)
 * [マルコフ連鎖モンテカルロ法とその周辺 読書会](http://readmcmc.connpass.com/)
 
 # 終了
 
+* [場の古典論 下読み会](fields)
 * [トポロジー・圏論・微分幾何 勉強会](http://topocat.connpass.com/)
 * [ラテン語からスペイン語へ](la2es)
 * [初級ラテン語勉強会](latin_start)
