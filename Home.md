@@ -22,7 +22,6 @@ https://whiteboardfox.com/|不要|10人
 # 現行
 
 * [古英語勉強会](old_english)
-* [比較言語学勉強会](comp_ling)
 
 # 休止中
 
@@ -32,6 +31,7 @@ https://whiteboardfox.com/|不要|10人
 
 # 終了
 
+* [比較言語学勉強会](comp_ling)
 * [場の古典論 下読み会](fields)
 * [トポロジー・圏論・微分幾何 勉強会](http://topocat.connpass.com/)
 * [ラテン語からスペイン語へ](la2es)
